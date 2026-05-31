@@ -42,6 +42,5 @@
 	<!--Expansions don't have another dll to depend on so they can be loaded without conditional -->
 		<li>1.5/ModSupport/Royalty</li>
 		<li>1.5/ModSupport/Ideology</li>
-		<li>1.5/ModSupport/Biotech</li>
   </v1.6>
 </loadFolders>
