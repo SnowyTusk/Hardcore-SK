@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ThingDef Name="SK_CavePlantBase" Class="SK.ThingDef_ClusterPlant" Abstract="True">
@@ -33,7 +33,7 @@
 			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
 			<neverBlightable>true</neverBlightable>
 		</plant>
-		<hideAtSnowDepth>0.4</hideAtSnowDepth>
+		<hideAtSnowOrSandDepth>0.4</hideAtSnowOrSandDepth>
 	</ThingDef>
 
 	<ThingDef ParentName="SK_CavePlantBase" Class="SK.ThingDef_ClusterPlant">

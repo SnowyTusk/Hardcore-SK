@@ -1,0 +1,6 @@
+Версия MSBuild 17.14.23+b0019275e для .NET Framework
+
+C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\SkyMind\Patch_MindState_AnyCloseHostilesChecker.cs(61,201): warning CS0252: Возможно, непреднамеренное сравнение ссылок; для получения сравнения значений приведите левую часть к типу "FieldInfo". [C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\SkyAI.classic.csproj]
+C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\SkyMind\Patch_MindState_AnyCloseHostilesChecker.cs(61,130): warning CS0252: Возможно, непреднамеренное сравнение ссылок; для получения сравнения значений приведите левую часть к типу "MethodInfo". [C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\SkyAI.classic.csproj]
+C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\SkyMind\Patch_MindState_AnyCloseHostilesChecker.cs(68,83): warning CS0252: Возможно, непреднамеренное сравнение ссылок; для получения сравнения значений приведите левую часть к типу "FieldInfo". [C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\SkyAI.classic.csproj]
+  SkyAI.classic -> C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\bin\Release\SkyAI.dll

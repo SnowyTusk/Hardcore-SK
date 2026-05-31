@@ -7,6 +7,15 @@
 		<!-- the supported version of SimpleSlavery was abandoned -->
 		<li IfModActive="fluffy.worktab">WorkTab</li>
 		<li IfModActive="fluffy.worktab">WorkTab/1.5</li>
-	</v1.5>	
+	</v1.5>
+	<v1.6>
+		<li>/</li>
+		<li>1.5</li>
+		<li IfModActive="derekbickley.ltocolonygroupsfinal">ColonyGroups</li>
+		<li IfModActive="derekbickley.ltocolonygroupsfinal">ColonyGroups/1.5</li>
+		<!-- the supported version of SimpleSlavery was abandoned -->
+		<li IfModActive="fluffy.worktab">WorkTab</li>
+		<li IfModActive="fluffy.worktab">WorkTab/1.5</li>
+	</v1.6>	
 </loadFolders>
  

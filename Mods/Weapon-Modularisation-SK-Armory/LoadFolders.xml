@@ -12,4 +12,10 @@
 		<!-- <li IfModNotActive="CETeam.CombatExtended">1.4/Vanilla</li> -->
 		<li IfModActive="CETeam.CombatExtended">CombatExtended/1.5</li>
 	</v1.5>
+	<v1.6>
+		<li>/</li>
+		<li>1.5</li>
+		<!-- <li IfModNotActive="CETeam.CombatExtended">1.4/Vanilla</li> -->
+		<li IfModActive="CETeam.CombatExtended">CombatExtended/1.5</li>
+	</v1.6>
 </loadFolders>

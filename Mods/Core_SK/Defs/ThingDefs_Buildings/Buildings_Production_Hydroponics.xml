@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- SATURATED SOIL -->
 	<ThingDef ParentName="StandartBuilding">
@@ -150,8 +150,7 @@
 				<texPath>Things/Building/Linked/Wall_Blueprint_Atlas</texPath>
 			</blueprintGraphicData>
 		</building>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<tickerType>Rare</tickerType>
+<tickerType>Rare</tickerType>
 		<rotatable>false</rotatable>
 		<neverMultiSelect>true</neverMultiSelect>
 		<comps>

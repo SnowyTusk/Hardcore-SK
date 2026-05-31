@@ -76,7 +76,7 @@
 	<TerrainDef>
 		<fertility>0</fertility>
 		<avoidWander>true</avoidWander>
-		<holdSnow>false</holdSnow>
+		<holdSnowOrSand>false</holdSnowOrSand>
 		<takeSplashes>true</takeSplashes>
 		<extinguishesFire>true</extinguishesFire>
 		<filthAcceptanceMask>
@@ -225,8 +225,7 @@
 	</ThingDef>
 
 	<!--<ThingDef ParentName="DubsSwimmingPoolBase">
-		<placingDraggableDimensions>2</placingDraggableDimensions>
-		<label>swimming pool atlas</label>
+<label>swimming pool atlas</label>
 		<thingClass>DubsBadHygiene.Building_FillableThing</thingClass>
 		<defName>DBHPoolAtlas</defName>
 		<size>(1, 1)</size>
@@ -562,8 +561,7 @@
 
 
 	<ThingDef ParentName="FurnitureWithQualityBase">
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<defName>DBHSaunaSeating</defName>
+<defName>DBHSaunaSeating</defName>
 		<label>Sauna seating</label>
 		<description>Slatted seating for sauna rooms</description> 
 		<designationCategory>Joy</designationCategory>

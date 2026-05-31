@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ThingDef ParentName="SK_DeciduousPlantBase">
@@ -18,7 +18,7 @@
 			<graphicClass>Graphic_Random</graphicClass>
 		</graphicData>
 		<pathCost>5</pathCost>
-		<hideAtSnowDepth>0.1</hideAtSnowDepth>
+		<hideAtSnowOrSandDepth>0.1</hideAtSnowOrSandDepth>
 		<ingestible>
 			<preferability>NeverForNutrition</preferability>
 			<foodType>Plant</foodType>

@@ -1,8 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- AmmoSet -->
-  <!--<AmmoSet_Javelins.label>javalinas</AmmoSet_Javelins.label>-->
+	<!-- AmmoSet -->
 
+	<AmmoSet_Javelins.label>javelins</AmmoSet_Javelins.label>
+
+	<!--<AmmoSet_Javelins.label>javalinas</AmmoSet_Javelins.label>-->
 
 </LanguageData>

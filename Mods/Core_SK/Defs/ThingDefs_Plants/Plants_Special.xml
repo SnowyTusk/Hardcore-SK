@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ThingDef ParentName="SK_PlantBase">
@@ -16,7 +16,7 @@
 			<texPath>Things/Plant/PlantGiantLeaf</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
 		</graphicData>
-		<hideAtSnowDepth>0.8</hideAtSnowDepth>
+		<hideAtSnowOrSandDepth>0.8</hideAtSnowOrSandDepth>
 		<plant>
 			<maxMeshCount>1</maxMeshCount>
 			<harvestTag>Standard</harvestTag>

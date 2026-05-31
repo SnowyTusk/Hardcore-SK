@@ -1380,7 +1380,7 @@
 			<recoilAmount>0.1</recoilAmount>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>true</hasStandardCommand>
-			<defaultProjectile>Bullet_80x256mmFuel_Thermobaric</defaultProjectile>
+			<defaultProjectile>Bullet_164x284mmDemo</defaultProjectile>
 			<warmupTime>3.3</warmupTime>
 			<range>42</range>
 			<burstShotCount>1</burstShotCount>
@@ -1395,7 +1395,7 @@
 			<magazineSize>1</magazineSize>
 			<AmmoGenPerMagOverride>3</AmmoGenPerMagOverride>
 			<reloadTime>9.8</reloadTime>
-			<ammoSet>AmmoSet_80x256mmFuel</ammoSet>
+			<ammoSet>AmmoSet_164x284mmDemo</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode>

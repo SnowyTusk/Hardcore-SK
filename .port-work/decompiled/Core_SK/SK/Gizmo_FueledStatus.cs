@@ -1,0 +1,60 @@
+using System;
+using UnityEngine;
+using Verse;
+
+namespace SK;
+
+[StaticConstructorOnStartup]
+public class Gizmo_FueledStatus : Gizmo
+{
+	public CompFueled refuelable;
+
+	private static readonly Texture2D FullBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.35f, 0.35f, 0.2f));
+
+	private static readonly Texture2D EmptyBarTex = SolidColorMaterials.NewSolidColorTexture(Color.black);
+
+	private static readonly Texture2D TargetLevelArrow = ContentFinder<Texture2D>.Get("UI/Misc/BarInstantMarkerRotated");
+
+	private const float ArrowScale = 0.5f;
+
+	public Gizmo_FueledStatus()
+	{
+		Order = -100f;
+	}
+
+	public override float GetWidth(float maxWidth)
+	{
+		return 140f;
+	}
+
+	public override GizmoResult GizmoOnGUI(Vector2 topLeft, float maxWidth, GizmoRenderParms parms)
+	{
+		Rect overRect = new Rect(topLeft.x, topLeft.y, GetWidth(maxWidth), 75f);
+		Find.WindowStack.ImmediateWindow(1523289473, overRect, WindowLayer.GameUI, (Action)delegate
+		{
+			Rect rect2;
+			Rect rect = (rect2 = overRect.AtZero().ContractedBy(6f));
+			rect2.height = overRect.height / 2f;
+			Text.Font = GameFont.Tiny;
+			Widgets.Label(rect2, refuelable.Props.FuelGizmoLabel);
+			Rect rect3 = rect;
+			rect3.yMin = overRect.height / 2f;
+			float fillPercent = refuelable.Fuel / refuelable.Props.fuelCapacity;
+			Widgets.FillableBar(rect3, fillPercent, FullBarTex, EmptyBarTex, doBorder: false);
+			if (refuelable.Props.targetFuelLevelConfigurable)
+			{
+				float num = refuelable.TargetFuelLevel / refuelable.Props.fuelCapacity;
+				float x = rect3.x + num * rect3.width - (float)TargetLevelArrow.width * 0.5f / 2f;
+				float y = rect3.y - (float)TargetLevelArrow.height * 0.5f;
+				GUI.DrawTexture(new Rect(x, y, (float)TargetLevelArrow.width * 0.5f, (float)TargetLevelArrow.height * 0.5f), TargetLevelArrow);
+			}
+			Text.Font = GameFont.Small;
+			Text.Anchor = TextAnchor.MiddleCenter;
+			Widgets.Label(rect3, refuelable.Fuel.ToString("F0") + " / " + refuelable.Props.fuelCapacity.ToString("F0"));
+			Text.Anchor = TextAnchor.UpperLeft;
+		}, true, false, 1f, (Action)null);
+		return new GizmoResult(GizmoState.Clear);
+	}
+}
+
+

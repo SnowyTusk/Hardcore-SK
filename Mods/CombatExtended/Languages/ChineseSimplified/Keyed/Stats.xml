@@ -17,7 +17,4 @@
 	<!-- EN: Long range radio -->
 	<CE_Long_Range_Radio>远程无线电</CE_Long_Range_Radio>
 
-	<CE_IsAmbientDamage>是环境伤害: {0}</CE_IsAmbientDamage> <!-- HSK added -->
-	<CE_DescEffectiveArmorType>有效护甲属性</CE_DescEffectiveArmorType>
-
 </LanguageData>

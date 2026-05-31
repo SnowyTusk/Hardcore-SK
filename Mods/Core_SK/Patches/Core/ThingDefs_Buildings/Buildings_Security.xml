@@ -48,8 +48,7 @@
 					<li>ForceBuildDuringSiege</li>
 				</buildingTags>
 			</building>
-			<placingDraggableDimensions>1</placingDraggableDimensions>
-			<stuffCategories>
+<stuffCategories>
 				<li>Fabric</li>
 				<li>Leathery</li>
 			</stuffCategories>
@@ -119,8 +118,7 @@
 					<li>ForceBuildDuringSiege</li>
 				</buildingTags>
 			</building>
-			<placingDraggableDimensions>1</placingDraggableDimensions>
-			<stuffCategories>
+<stuffCategories>
 				<li>Stony</li>
 				<li>Woody</li>
 				<li>Bricks</li>

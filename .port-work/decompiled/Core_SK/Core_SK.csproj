@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Core_SK</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\Harmony\Current\Assemblies\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="CombatExtended">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\CombatExtended\Assemblies\CombatExtended.dll</HintPath>
+    </Reference>
+    <Reference Include="Rimatomics">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\Rimatomics_SK\Assemblies\Rimatomics.dll</HintPath>
+    </Reference>
+    <Reference Include="0PrepatcherAPI">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\Prepatcher\Assemblies\0PrepatcherAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="AlienRace">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\AlienRaces\1.6\Assemblies\AlienRace.dll</HintPath>
+    </Reference>
+    <Reference Include="ExpandedRoofing">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\Core_SK_ExpandedRoofing\Assemblies\ExpandedRoofing.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="LWM.DeepStorage">
+      <HintPath>C:\Programming\Projects\Forks\Hardcore-SK\Mods\Core_SK_DeepStorage\Assemblies\LWM.DeepStorage.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -750,8 +750,7 @@
 		</stuffCategories>
 		<costStuffCount>5</costStuffCount>
 		<rotatable>false</rotatable>
-		<placingDraggableDimensions>2</placingDraggableDimensions>
-		<researchPrerequisites>
+<researchPrerequisites>
 			<li>MicroelectronicsBasics</li>
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>12</constructionSkillPrerequisite>

@@ -15,7 +15,7 @@
 			<texPath>Things/Plant/PlantSavannaGrass</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
 		</graphicData>
-		<hideAtSnowDepth>0.4</hideAtSnowDepth>
+		<hideAtSnowOrSandDepth>0.4</hideAtSnowOrSandDepth>
 		<fillPercent>0</fillPercent>
 		<plant>
 			<leaflessGraphicPath>Things/Plant/PlantSavannaGrass_Leafless</leaflessGraphicPath>

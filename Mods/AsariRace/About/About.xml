@@ -1,10 +1,11 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
 	<name>AsariRace</name>
 	<author>skyarkhangel</author>
 	<supportedVersions>
 		<li>1.4</li>
 		<li>1.5</li>
+		<li>1.6</li>
 	</supportedVersions>
 	<packageId>skyarkhangel.asarirace</packageId>
 	<url>https://github.com/skyarkhangel/Hardcore-SK</url>

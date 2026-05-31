@@ -25,8 +25,7 @@
 		</building>
 		<passability>Standable</passability>
 		<designationCategory>Accessories</designationCategory>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<altitudeLayer>FloorEmplacement</altitudeLayer>
+<altitudeLayer>FloorEmplacement</altitudeLayer>
 		<pathCost>0</pathCost>
 		<costList>
 			<Plastic>5</Plastic>
@@ -64,8 +63,7 @@
 			<Mass>1.5</Mass>
 		</statBases>
 		<description>This LED rope light can be placed over walls and other buildings. It requires 2 W and can be used to help move power around otherwise inaccessable areas.</description>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Plastic>2</Plastic>
 			<ComponentIndustrial>1</ComponentIndustrial>
 			<ElectronicComponents>1</ElectronicComponents>

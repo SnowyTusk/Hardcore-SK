@@ -14,8 +14,7 @@
 		<altitudeLayer>Building</altitudeLayer>
 		<blockLight>false</blockLight>
 		<rotatable>false</rotatable>
-		<placingDraggableDimensions>2</placingDraggableDimensions>
-		<constructEffect>ConstructDirt</constructEffect>
+<constructEffect>ConstructDirt</constructEffect>
 		<size>(1,1)</size>
 		<pathCost>60</pathCost>
 		<passability>PassThroughOnly</passability>

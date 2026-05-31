@@ -5,25 +5,11 @@
 	<author>CE Team</author>
 	<url>https://github.com/CombatExtended-Continued/CombatExtended</url>
 	<supportedVersions>
-		<li>1.5</li>
+		<li>1.6</li>
 	</supportedVersions>
 	<packageId>CETeam.CombatExtended</packageId>
-	<description>Version: 15.6.3.1\n\nExtends combat mechanics to make them deeper and more tactical.
-
-	[Russian]
-
-Этот мод является продолжением мода Combat Realism, с другим автором и виденьем.
-
-Мод должен быть совместим с модами: EPOE, Apparello, Hand’n’Footwear, Achtung!, Zombieland, Vanilla-Friendly Weapon Expansion 
-Расширяет боевую механику, чтобы сделать бои более глубокими и более тактическими.
-
-	[Spanish]
-
-Extiende la mecánica de combate para hacerlos más profundos y más tácticos
-
-	</description>
-
-	<modVersion>15.6.3.1</modVersion>
+	<modVersion>16.7.2.0</modVersion>
+	<description>Extends combat mechanics to make them deeper and more tactical.</description>
 	<modIconPath IgnoreIfNoMatchingField="True">UI/Icons/CE_ModIcon_JustHat</modIconPath>
 	<modDependencies>
 		<li>
@@ -41,7 +27,6 @@ Extiende la mecánica de combate para hacerlos más profundos y más tácticos
 		<li>me.samboycoding.betterloading</li>
 		<li>me.samboycoding.betterloading.dev</li>
 		<li>majorhoff.rimthreaded</li>
-		<li>falconne.AFF</li>
 		<li>Sk.FlankingBonus</li>
 		<li>Mlie.TheyreInTheTrees</li>
 		<li>Mlie.YayosCombat3</li>
@@ -64,17 +49,18 @@ Extiende la mecánica de combate para hacerlos más profundos y más tácticos
 		<li>miho.fortifiedoutremer</li>
 		<li>co.uk.epicguru.whatsthatmod</li>
 		<li>sarg.alphagenes</li>
+		<li>sarg.alphabiomes</li>
 		<li>accurex.medievalempireoverhaul</li>
+		<li>BlackMarket420.Kerberos</li>
+		<li>van.beasts</li>	
 	</loadBefore>
 	<loadAfter>
-		<li>brrainz.harmony</li><!--
+		<li>brrainz.harmony</li>
 		<li>TheInfinityIQ.Halo.UNSC</li>
-		<li>TheKingInYellow.Lope</li>-->
+		<li>TheKingInYellow.Lope</li>
 		<li>Ludeon.RimWorld</li>
 		<li>Ludeon.RimWorld.Royalty</li>
-		<li>Ludeon.RimWorld.Biotech</li>
-		<li>Ludeon.RimWorld.Ideology</li>
-		<li>Ludeon.RimWorld.Anomaly</li><!--
+		<li>Ludeon.RimWorld.Anomaly</li>
 		<li>RunneLatki.RabbieRaceMod</li>
 		<li>HC.GiantRace</li>
 		<li>neronix17.fr.compilation</li>
@@ -91,7 +77,7 @@ Extiende la mecánica de combate para hacerlos más profundos y más tácticos
 		<li>sgc.moreutilitypacks</li>
 		<li>OskarPotocki.VFE.Pirates</li>
 		<li>JGH.MechanoidBench3</li>
-		<li>VanillaExpanded.VTEXE.SOS2</li>
+		<li>sarg.alphaanimals</li>
 		<li>sarg.magicalmenagerie</li>
 		<li>ObsidiaExpansion.Xenos.Mothoids</li>
 		<li>Roo.AntyRaceMod</li>
@@ -105,13 +91,17 @@ Extiende la mecánica de combate para hacerlos más profundos y más tácticos
 		<li>Argon.VMEu</li>
 		<li>Bonible.rimsenalfactions</li>
 		<li>kentington.saveourship2</li>
-		<li>oskarpotocki.vfe.mechanoid</li>-->
+		<li>oskarpotocki.vfe.mechanoid</li>
 		<li>mlie.reinforcedmechanoid2</li>
 		<li>Trickity.Samurai.Faction</li>
 		<li>oskarpotocki.vfe.medieval2</li>
 		<li>rooboid.faun</li>
 		<li>rooboid.satyr</li>
+		<li>det.spacerarsenal</li>
+		<li>det.venators</li>
 		<li>DankPyon.Medieval.Overhaul</li>
+		<li>vanillaquestsexpanded.deadlife</li>
+		<li>vanillaracesexpanded.android</li>
 	</loadAfter>
 
 </ModMetaData>

@@ -66,7 +66,6 @@
 		</graphicData>
 		<statBases>
 			<Mass>0.016</Mass>
-			<MarketValue>0.13</MarketValue>
 		</statBases>
 		<ammoClass>StoneArrow</ammoClass>
 		<tradeTags>
@@ -81,9 +80,6 @@
 			<texPath>Things/Ammo/Neolithic/Arrow/Steel</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
-		<statBases>
-			<MarketValue>0.53</MarketValue>
-		</statBases>
 		<ammoClass>SteelArrow</ammoClass>
 	</ThingDef>
 
@@ -96,7 +92,6 @@
 		</graphicData>
 		<statBases>
 			<Mass>0.017</Mass>
-			<MarketValue>1.07</MarketValue>
 		</statBases>
 		<ammoClass>PlasteelArrow</ammoClass>
 		<generateAllowChance>0.2</generateAllowChance>
@@ -109,9 +104,6 @@
 			<texPath>Things/Ammo/Neolithic/Arrow/Venom</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
-		<statBases>
-			<MarketValue>1.55</MarketValue>
-		</statBases>
 		<ammoClass>VenomArrow</ammoClass>
 		<generateAllowChance>0.1</generateAllowChance>
 	</ThingDef>
@@ -125,7 +117,6 @@
 		</graphicData>
 		<statBases>
 			<Mass>0.017</Mass>
-			<MarketValue>1.16</MarketValue>
 		</statBases>
 		<ammoClass>FlameArrow</ammoClass>
 		<generateAllowChance>0.2</generateAllowChance>
@@ -165,13 +156,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Stone</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Stone</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseArrowProjectile">
@@ -189,13 +180,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Steel</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Steel</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseArrowProjectile">
@@ -214,13 +205,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Plasteel</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Plasteel</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseArrowProjectile">
@@ -239,13 +230,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Steel</preExplosionSpawnThingDef><!--Spawns steel arrow-->
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Venom</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseArrowProjectile">
@@ -262,15 +253,18 @@
 			<damageAmountBase>3</damageAmountBase>
 			<preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
 			<preExplosionSpawnChance>0.16</preExplosionSpawnChance>
+			<targetParams>
+        		<canTargetLocations>true</canTargetLocations>
+      		</targetParams>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Flame</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.85</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- ================== Projectiles (Recurve Bow) ================== -->
@@ -302,13 +296,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Stone</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Stone</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseStreamlinedArrowProjectile">
@@ -326,13 +320,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Steel</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Steel</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseStreamlinedArrowProjectile">
@@ -351,13 +345,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Plasteel</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Plasteel</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseStreamlinedArrowProjectile">
@@ -376,13 +370,13 @@
 			<preExplosionSpawnThingDef>Ammo_Arrow_Steel</preExplosionSpawnThingDef>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Venom</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.65</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BaseStreamlinedArrowProjectile">
@@ -399,15 +393,18 @@
 			<damageAmountBase>4</damageAmountBase>
 			<preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
 			<preExplosionSpawnChance>0.16</preExplosionSpawnChance>
+			<targetParams>
+        		<canTargetLocations>true</canTargetLocations>
+      		</targetParams>
 		</projectile>
 		<modExtensions>
-            <li Class="ProjectileImpactFX.EffectProjectileExtension">
+			<li Class="ProjectileImpactFX.EffectProjectileExtension">
 				<AutoAssign>false</AutoAssign>
 				<CreateTerrainEffects>true</CreateTerrainEffects>
 				<StuckProjectileFleckDef>Fleck_CELandedArrow_Flame</StuckProjectileFleckDef>
 				<StuckProjectileFleckSize>0.85</StuckProjectileFleckSize>
-            </li>
-        </modExtensions>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<!-- ==================== Recipes ========================== -->

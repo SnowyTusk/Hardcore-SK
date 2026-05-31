@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 
@@ -242,8 +242,7 @@
 			<Flammability>1.0</Flammability>
 		</statBases>
 		<selectable>false</selectable>
-		<placingDraggableDimensions>2</placingDraggableDimensions>
-		<costList>
+<costList>
 			<ConcreteResource>5</ConcreteResource>
 			<ComponentIndustrial>3</ComponentIndustrial>
 			<ElectronicComponents>1</ElectronicComponents>

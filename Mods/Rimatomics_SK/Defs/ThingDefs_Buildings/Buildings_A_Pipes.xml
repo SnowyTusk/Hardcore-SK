@@ -49,8 +49,7 @@
       <WorkToBuild>175</WorkToBuild>
       <Beauty>-2</Beauty>
     </statBases>
-    <placingDraggableDimensions>1</placingDraggableDimensions>
-		<stuffCategories>
+<stuffCategories>
 			<li>StrongMetallic</li>
 		</stuffCategories>
 		<costStuffCount>10</costStuffCount>

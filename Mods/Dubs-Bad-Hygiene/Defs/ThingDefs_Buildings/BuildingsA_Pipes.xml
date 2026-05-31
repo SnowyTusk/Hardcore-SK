@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
   <!-- Pipes  -->
@@ -33,8 +33,7 @@
       <WorkToBuild>250</WorkToBuild>
       <Flammability>1.0</Flammability>
     </statBases>
-    <placingDraggableDimensions>1</placingDraggableDimensions>
-    <rotatable>false</rotatable>
+<rotatable>false</rotatable>
     <neverMultiSelect>true</neverMultiSelect>
     <clearBuildingArea>false</clearBuildingArea>
     <placeWorkers>

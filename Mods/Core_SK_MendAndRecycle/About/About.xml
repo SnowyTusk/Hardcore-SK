@@ -1,4 +1,4 @@
-﻿<ModMetaData>
+<ModMetaData>
   <packageId>notfood.MendAndRecycle</packageId>
   <name>Core SK - MendAndRecycle</name>
   <author>NotFood</author>
@@ -9,6 +9,7 @@
     <li>1.3</li>
     <li>1.4</li>
     <li>1.5</li>
+		<li>1.6</li>
   </supportedVersions>
   <loadBefore>
     <li>skyarkhangel.HSK</li>

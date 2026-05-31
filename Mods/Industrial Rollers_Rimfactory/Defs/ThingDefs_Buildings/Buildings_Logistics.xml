@@ -587,8 +587,7 @@
   </ThingDef>
   <!--======================================= Conveyor belt base   ===============================================-->
   <ThingDef Name="PRF_DraggableConveyorBelt_Base" ParentName="PRF_Conveyor_Base" Abstract="true">
-    <placingDraggableDimensions>1</placingDraggableDimensions>
-  </ThingDef>
+</ThingDef>
 
   <!--======================================= Conveyor belt normal ===============================================-->
   <ThingDef ParentName="PRF_DraggableConveyorBelt_Base">
