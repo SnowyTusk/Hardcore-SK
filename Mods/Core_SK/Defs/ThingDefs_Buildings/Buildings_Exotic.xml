@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ThingDef Abstract="True" Name="CrashedShipPartBase" ParentName="SK_BuildingBase">
@@ -85,9 +85,11 @@
 				<droneLevel>2</droneLevel>
 			</li>
 			<li Class="CompProperties_AnimalInsanityPulser" />
+			<li Class="CompProperties_AmbientSound">
+				<sound>CrashedShipPart_Ambience</sound>
+			</li>
 		</comps>
 		<building>
-			<soundAmbient>CrashedShipPart_Ambience</soundAmbient>
 		</building>
 	</ThingDef>
 
@@ -195,7 +197,6 @@
 		<uiIconScale>1.4</uiIconScale>
 		<building>
 			<claimable>false</claimable>
-			<soundAmbient>ShuttleIdle_Ambience</soundAmbient>
 			<destroySound>BuildingDestroyed_Metal_Big</destroySound>
 		</building>
 		<inspectorTabs>
@@ -210,6 +211,9 @@
 				<showOverallStats>false</showOverallStats>
 				<pawnLoadedSound>Shuttle_PawnLoaded</pawnLoadedSound>
 				<pawnExitSound>Shuttle_PawnExit</pawnExitSound>
+			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>ShuttleIdle_Ambience</sound>
 			</li>
 		</comps>
 	</ThingDef>

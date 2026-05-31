@@ -6,6 +6,7 @@
 		<label>Spotted Hyena</label>
 		<description>A mid sized, Spotted Hyena that hunt in packs. Its mouth-grip strength is very powerful.</description>
 		<statBases>
+			<Wildness>0.62</Wildness>
 			<MoveSpeed>6.8</MoveSpeed>
 			<ComfyTemperatureMin>8</ComfyTemperatureMin>
 			<ComfyTemperatureMax>62</ComfyTemperatureMax>
@@ -108,7 +109,6 @@
 			<gestationPeriodDays>10</gestationPeriodDays>
 			<nameOnTameChance>0.65</nameOnTameChance>
 			<trainability>Advanced</trainability>
-			<wildness>0.62</wildness>
 			<nuzzleMtbHours>24</nuzzleMtbHours>
 			<litterSizeCurve>
 				<points>

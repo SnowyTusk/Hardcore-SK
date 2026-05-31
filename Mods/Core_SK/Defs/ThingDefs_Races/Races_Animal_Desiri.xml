@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- Animal -->
 	<ThingDef Name="ThingBaseDesiri" ParentName="SK_AnimalThingBase">
@@ -7,6 +7,7 @@
 		<description>A small predator native to Orassia. It usually hunts small game like mice and voles, sometimes burrowing through a meter of snow to reach its prey... and the giant spiders native to Orassia. They use their strong jaws to crush their prey's exoskeleton and/or bones, and are surprisingly durable for their size. A somewhat popular pet among orassans, due to their instinct to bond with a partner. They typically live in pairs because of this. Since ancient times, they have been used to produce the drug known as synchronisity. How it's done varies based on cultural practices, since any bodily fluid would work in theory, but it is gathered through harvesting their milk... it's up to your imagination as to how the males are "milked." The milk must be evaporated to get the raw synchronisity, so it is of little culinary signifigance.</description>
 		<devNote>warg-1</devNote>
 		<statBases>
+			<Wildness>0.35</Wildness>
 			<Mass>7</Mass>
 			<ComfyTemperatureMin>-50</ComfyTemperatureMin>
 			<ComfyTemperatureMax>40</ComfyTemperatureMax>
@@ -109,7 +110,6 @@
 			<foodType>OmnivoreRoughAnimal</foodType>
 			<leatherDef>Leather_Fox</leatherDef>
 			<trainability>Advanced</trainability>			
-			<wildness>0.35</wildness>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<petness>0.7</petness>
 			<nuzzleMtbHours>36</nuzzleMtbHours>

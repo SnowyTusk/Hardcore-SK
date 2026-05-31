@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- Animal -->
 	<ThingDef ParentName="SK_AnimalThingBase">
@@ -7,6 +7,7 @@
 		<devNote>chicken-1</devNote>
 		<description>A small gamebird notable for its feathered feet, to better survive in frigid temperatures.</description>
 		<statBases>
+			<Wildness>0.05</Wildness>
 			<Mass>2</Mass>
 			<MoveSpeed>2.5</MoveSpeed>
 			<ComfyTemperatureMin>-30</ComfyTemperatureMin>
@@ -71,7 +72,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Bird</leatherDef>
 			<trainability>None</trainability>
-			<wildness>0.05</wildness>
 			<gestationPeriodDays>5</gestationPeriodDays>
 			<roamMtbDays>5</roamMtbDays>
 			<mateMtbHours>3</mateMtbHours>

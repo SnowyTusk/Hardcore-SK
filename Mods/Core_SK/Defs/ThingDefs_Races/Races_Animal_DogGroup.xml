@@ -1,8 +1,9 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<ThingDef ParentName="SK_AnimalThingBase" Name="AnimalDogBase" Abstract="True">
 		<devNote>cat-1</devNote>
 		<statBases>
+			<Wildness>0.2</Wildness>
 			<Mass>40</Mass>
 			<MoveSpeed>7.2</MoveSpeed>
 			<ComfyTemperatureMin>-25</ComfyTemperatureMin>
@@ -30,7 +31,6 @@
 			<nameOnTameChance>1</nameOnTameChance>
 			<manhunterOnDamageChance>0.5</manhunterOnDamageChance>
 			<trainability>Advanced</trainability>
-			<wildness>0.2</wildness>
 			<nuzzleMtbHours>12</nuzzleMtbHours>
 			<litterSizeCurve>
 				<points>
@@ -76,6 +76,7 @@
 		<label>yorkshire terrier</label>
 		<description>A small, even-tempered dog. Originally bred to hunt rats, it later became a show and companionship animal. Some consider it useless, but the mood boost it gives by nuzzling can outweight the cost of feeding it.</description>
 		<statBases>
+			<Wildness>0</Wildness>
 			<Mass>10</Mass>
 			<MoveSpeed>4.8</MoveSpeed>
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
@@ -120,7 +121,6 @@
 			<nuzzleMtbHours>12</nuzzleMtbHours>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
-			<wildness>0</wildness>
 			<lifeExpectancy>15</lifeExpectancy>
 			<soundEating>PredatorSmall_Eat</soundEating>
 		</race>

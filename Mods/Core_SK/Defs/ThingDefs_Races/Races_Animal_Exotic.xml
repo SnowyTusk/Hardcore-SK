@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- Feenix -->
 	<ThingDef ParentName="SK_AnimalThingBase">
@@ -8,6 +8,7 @@
 		<description>Said to be fire incarnate, a single Feenix can lay waste to an entire colony. The leave a trail of flames wherever they go. Their hearts will continue to pulse with heat even after the creature has died.</description>
 		<tickerType>Normal</tickerType>
 		<statBases>
+			<Wildness>0.72</Wildness>
 			<Mass>130</Mass>
 			<Flammability>0</Flammability>
 			<MoveSpeed>7.0</MoveSpeed>
@@ -147,7 +148,6 @@
 			<leatherDef>Leather_FireDragonskin</leatherDef>
 			<trainability>Advanced</trainability>
 			<gestationPeriodDays>24</gestationPeriodDays>
-			<wildness>0.72</wildness>
 			<manhunterOnTameFailChance>0.4</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>
 			<lifeExpectancy>150</lifeExpectancy>
@@ -251,6 +251,7 @@
 		<description>A large, volatile draconic predator. Unlike true dragons, wyverns are capable of flight using their modified arms rather than distinct wing appendages.</description>
 		<tickerType>Normal</tickerType>
 		<statBases>
+			<Wildness>0.7</Wildness>
 			<Mass>130</Mass>
 			<Flammability>0</Flammability>
 			<MoveSpeed>7.2</MoveSpeed>
@@ -383,7 +384,6 @@
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<gestationPeriodDays>23</gestationPeriodDays>
 			<trainability>Advanced</trainability>
-			<wildness>0.7</wildness>
 			<manhunterOnTameFailChance>0.35</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>
 			<lifeExpectancy>130</lifeExpectancy>
@@ -490,6 +490,7 @@
 		</comps>
 		<tickerType>Normal</tickerType>
 		<statBases>
+			<Wildness>0.71</Wildness>
 			<Mass>120</Mass>
 			<Flammability>1</Flammability>
 			<LeatherAmount>50</LeatherAmount>
@@ -611,7 +612,6 @@
 			<leatherDef>Leather_KirinHide</leatherDef>
 			<gestationPeriodDays>22</gestationPeriodDays>
 			<trainability>Advanced</trainability>
-			<wildness>0.71</wildness>
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.6</manhunterOnDamageChance>
 			<lifeExpectancy>160</lifeExpectancy>
@@ -712,6 +712,7 @@
 		<devNote>misc</devNote>
 		<description>A behir is a huge blue serpentine magical beast with a crocodilian head; the creature is around forty feet long and weighs around four thousand pounds. They can run quickly on their twelve short, powerful legs, or slither by folding their legs close to their body.</description>
 		<statBases>
+			<Wildness>0.85</Wildness>
 			<Mass>260</Mass>
 			<MoveSpeed>8.5</MoveSpeed>
 			<ComfyTemperatureMin>-170</ComfyTemperatureMin>
@@ -880,7 +881,6 @@
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Thrumbo</leatherDef>
 			<gestationPeriodDays>25</gestationPeriodDays>
-			<wildness>0.85</wildness>
 			<trainability>Advanced</trainability>
 			<petness>0</petness>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>
@@ -997,6 +997,7 @@
 		<devNote>misc</devNote>
 		<description>Quiet, cunning, elegant and ruthless, these protobird species were originally developed to resolve an increasing warg population problem. Someone quickly realized that adding another alpha predator doesn't help an already broken ecosystem, and the project was cancelled. Scientists then started a new development project that was aimed at making raptors the pets of rich people. Because of that, these raptors now have colorful feathers.</description>
 		<statBases>
+			<Wildness>0.9</Wildness>
 			<Mass>160</Mass>
 			<MoveSpeed>6.9</MoveSpeed>
 			<ComfyTemperatureMin>-30</ComfyTemperatureMin>
@@ -1146,7 +1147,6 @@
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_FeatheredRaptorLeather</leatherDef>
 			<gestationPeriodDays>14</gestationPeriodDays>
-			<wildness>0.9</wildness>
 			<trainability>Advanced</trainability>
 			<petness>0</petness>
 			<manhunterOnDamageChance>0.75</manhunterOnDamageChance>
@@ -1281,6 +1281,7 @@
 		<thingClass>SK.Events.FeralPawn</thingClass>
 		<description>A ghostly hound of lore, the sight of it is rumoured to foretell one's death.</description>
 		<statBases>
+			<Wildness>0.95</Wildness>
 			<Mass>310</Mass>
 			<MoveSpeed>6</MoveSpeed>
 			<ComfyTemperatureMin>-278</ComfyTemperatureMin>
@@ -1371,7 +1372,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_BarghestFur</leatherDef>
 			<gestationPeriodDays>11</gestationPeriodDays>
-			<wildness>0.95</wildness>
 			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>
 			<nuzzleMtbHours>60</nuzzleMtbHours>

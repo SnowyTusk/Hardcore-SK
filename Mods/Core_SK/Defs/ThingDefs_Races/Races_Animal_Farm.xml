@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 
@@ -10,6 +10,7 @@
 		<devNote>pig</devNote>
 		<description>The pig was one of the first animals domesticated by humans. It is commonly raised for meat, and is easy to feed because of its omnivorous diet. Though pigs are self-serving by disposition, they can be trained in complex tasks.</description>
 		<statBases>
+			<Wildness>0.05</Wildness>
 			<Mass>30</Mass>
 			<MoveSpeed>2.8</MoveSpeed>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
@@ -55,7 +56,6 @@
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<nuzzleMtbHours>36</nuzzleMtbHours>
-			<wildness>0.05</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<trainability>None</trainability>
 			<gestationPeriodDays>5.661</gestationPeriodDays>
@@ -197,6 +197,7 @@
 		<devNote>cow</devNote>
 		<description>A large domesticated ungulate, cows have been bred for millennia to produce huge amounts of milk, meat, and leather. They are exceptionally gentle creatures and will never seek revenge, no matter how many times they are harmed. Most of them are so adapted to farm life that they cannot survive in the wild.</description>
 		<statBases>
+			<Wildness>0.05</Wildness>
 			<Mass>120</Mass>
 			<MoveSpeed>3.5</MoveSpeed>
 			<ComfyTemperatureMin>-14</ComfyTemperatureMin>
@@ -262,7 +263,6 @@
 			<gestationPeriodDays>6.66</gestationPeriodDays>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
-			<wildness>0.05</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<nuzzleMtbHours>32</nuzzleMtbHours>
 			<litterSizeCurve>
@@ -412,6 +412,7 @@
 		<devNote>sheep-1</devNote>
 		<description>A medium-sized ungulate closely related to the llama, the alpaca is often farmed for its remarkably soft wool.</description>
 		<statBases>
+			<Wildness>0.2</Wildness>
 			<Mass>90</Mass>
 			<MoveSpeed>5.2</MoveSpeed>
 			<CarryWeight>130</CarryWeight>
@@ -490,7 +491,6 @@
 			<leatherDef>Leather_Plain</leatherDef>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
-			<wildness>0.2</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<nuzzleMtbHours>36</nuzzleMtbHours>
 			<gestationPeriodDays>6.66</gestationPeriodDays>
@@ -621,6 +621,7 @@
 		<devNote>cow-1</devNote>
 		<description>A large plant eating mammal appearing in the savannah wilderness. Tamed are quite docile, but enraged are fast and dangerous.</description>
 		<statBases>
+			<Wildness>0.6</Wildness>
 			<Mass>175</Mass>
 			<MoveSpeed>4.7</MoveSpeed>
 			<ComfyTemperatureMin>-55</ComfyTemperatureMin>
@@ -724,7 +725,6 @@
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Plain</leatherDef>
 			<gestationPeriodDays>6.66</gestationPeriodDays>
-			<wildness>0.6</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<trainability>None</trainability>
 			<manhunterOnDamageChance>0.15</manhunterOnDamageChance>
@@ -830,6 +830,7 @@
 		<devNote>cow-1</devNote>
 		<description>Naturally curious about the world, goats are among the friendliest domesticated creature bred by mankind.</description>
 		<statBases>
+			<Wildness>0.07</Wildness>
 			<Mass>55</Mass>
 			<MoveSpeed>3.9</MoveSpeed>
 			<ComfyTemperatureMin>-20</ComfyTemperatureMin>
@@ -869,7 +870,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Plain</leatherDef>
-			<wildness>0.07</wildness>
 			<roamMtbDays>7</roamMtbDays>
 			<trainability>None</trainability>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
@@ -1005,6 +1005,7 @@
 		<devNote>cow-1</devNote>
 		<description>Yaks are robust cattle with a bulky frame, short but thick legs, and rounded cloven hooves that are splayed to help them walk in snow.</description>
 		<statBases>
+			<Wildness>0.21</Wildness>
 			<MoveSpeed>3.2</MoveSpeed>
 			<ComfyTemperatureMin>-45</ComfyTemperatureMin>
 			<MarketValue>720</MarketValue>
@@ -1098,7 +1099,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<leatherDef>Leather_Plain</leatherDef>
 			<useMeatFrom>Muffalo</useMeatFrom>
-			<wildness>0.21</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<petness>0.3</petness>
 			<trainability>None</trainability>
@@ -1242,6 +1242,7 @@
 		<label>guinea pig</label>
 		<description>Neither a pig or a creature from Guinea, these little rodents are bred to be a household pet and a delicious dinner.</description>
 		<statBases>
+			<Wildness>0.60</Wildness>
 			<MoveSpeed>5.0</MoveSpeed>
 			<MarketValue>150</MarketValue>
 			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
@@ -1306,7 +1307,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.60</wildness>
 			<trainability>None</trainability>
 			<petness>0.30</petness>
 			<mateMtbHours>8</mateMtbHours>
@@ -1441,6 +1441,7 @@
 		<devNote>cow-1</devNote>
 		<description>A small relative of the horse, domesticated in ancient times for farm work. Its goofy call is simultaneously annoying and endearing.</description>
 		<statBases>
+			<Wildness>0.03</Wildness>
 			<MoveSpeed>5.3</MoveSpeed>
 			<MarketValue>320</MarketValue>
 			<ComfyTemperatureMin>-25</ComfyTemperatureMin>
@@ -1508,7 +1509,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Plain</leatherDef>
 			<gestationPeriodDays>6.66</gestationPeriodDays>
-			<wildness>0.03</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<petness>0.60</petness>
 			<trainability>None</trainability>

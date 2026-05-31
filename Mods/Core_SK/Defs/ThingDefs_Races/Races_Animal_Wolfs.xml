@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== Wolves ================================= -->
 	<ThingDef Name="SK_WolfThingBase" ParentName="SK_AnimalThingBase" Abstract="True">
 		<devNote>warg-1</devNote>
 		<statBases>
+			<Wildness>0.7</Wildness>
 			<Mass>60</Mass>
 			<MoveSpeed>7.6</MoveSpeed>
 			<ComfyTemperatureMin>-50</ComfyTemperatureMin>
@@ -86,7 +87,6 @@
 			<gestationPeriodDays>10</gestationPeriodDays>
 			<nameOnTameChance>1</nameOnTameChance>
 			<trainability>Advanced</trainability>
-			<wildness>0.7</wildness>
 			<nuzzleMtbHours>36</nuzzleMtbHours>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>

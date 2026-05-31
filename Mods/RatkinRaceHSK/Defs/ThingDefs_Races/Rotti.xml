@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ThingDef ParentName="AnimalThingBase">
@@ -6,6 +6,7 @@
 		<label>Rotti</label>
 		<description>A domesticated rat of unusually large size and intelligence.</description>
 		<statBases>
+			<Wildness>0.55</Wildness>
 			<MoveSpeed>3.9</MoveSpeed>
 			<MarketValue>400</MarketValue>
 			<Mass>10</Mass>
@@ -66,7 +67,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<leatherDef>Leather_Light</leatherDef>
 			<useMeatFrom>Elephant</useMeatFrom>
-			<wildness>0.55</wildness>
 			<petness>1</petness>
 			<nuzzleMtbHours>120</nuzzleMtbHours>
 			<gestationPeriodDays>20</gestationPeriodDays>

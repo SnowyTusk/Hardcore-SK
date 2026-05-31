@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 	<ThingDef ParentName="SK_AnimalThingBase">
@@ -6,6 +6,7 @@
 		<label>Mosquito</label>
 		<description>Mosquitoes are small, parasitic, flies whose tube-like mouthparts (called a proboscis) pierce the hosts' skin to consume blood. This rimworld variety has adapted to be omnivorious, but prefers the succelent taste of fresh blood if possible. Mosquitoes are known to carry and spread diseases.</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<Mass>1</Mass>
 			<MoveSpeed>7.5</MoveSpeed>
 			<ComfyTemperatureMin>0</ComfyTemperatureMin>
@@ -57,7 +58,6 @@
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
 			<petness>0</petness>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>1</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<lifeExpectancy>3</lifeExpectancy>
@@ -142,6 +142,7 @@
 		<label>Crashbug</label>
 		<description>These fearsome, carnivorous beetle-bugs are small and hard to find, and they can often be fatal if one strikes. They attack by ramming or crashing into their target. This is what earned them their name of Crashbug.</description>
 		<statBases>
+			<Wildness>0.85</Wildness>
 			<Mass>1</Mass>
 			<MoveSpeed>3.5</MoveSpeed>
 			<ArmorRating_Blunt>0.7</ArmorRating_Blunt>
@@ -209,7 +210,6 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<petness>0</petness>
-			<wildness>0.85</wildness>
 			<manhunterOnTameFailChance>0.6</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<lifeExpectancy>6</lifeExpectancy>
@@ -298,6 +298,7 @@
 		<label>Fly</label>
 		<description>The small housefly has evolved on this rimworld to become a common and larger nuisance insect. Flies are known to carry and spread diseases.</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<Mass>1</Mass>
 			<MoveSpeed>8.0</MoveSpeed>
 			<ComfyTemperatureMin>0</ComfyTemperatureMin>
@@ -349,7 +350,6 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.99</wildness>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>1.00</manhunterOnTameFailChance>
 			<lifeExpectancy>3</lifeExpectancy>
@@ -435,6 +435,7 @@
 		<label>Flea</label>
 		<description>Fleas are wingless insects with mouthparts adapted for piercing skin and sucking blood. Fleas are external parasites, living by hematophagy off the blood of mammals.</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<Mass>0.3</Mass>
 			<MoveSpeed>3.0</MoveSpeed>
 			<ComfyTemperatureMin>0</ComfyTemperatureMin>
@@ -487,7 +488,6 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.99</wildness>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<lifeExpectancy>3</lifeExpectancy>
 			<lifeStageAges>
@@ -571,6 +571,7 @@
 		<label>cockroach</label>
 		<description>Cockroaches are omnivorous scavengers. They are attracted particularly to meats, starches, sugars, and fatty foods.</description>
 		<statBases>
+			<Wildness>0.85</Wildness>
 			<Mass>0.5</Mass>
 			<MoveSpeed>2.8</MoveSpeed>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
@@ -625,7 +626,6 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<petness>0</petness>
-			<wildness>0.85</wildness>
 			<manhunterOnTameFailChance>0.01</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<lifeExpectancy>3</lifeExpectancy>
@@ -713,6 +713,7 @@
 		<label>Cropeater</label>
 		<description>A small beetle that enjoys devouring plants.</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<MoveSpeed>3.2</MoveSpeed>
 			<Mass>0.8</Mass>
 			<EatingSpeed>0.5</EatingSpeed>
@@ -762,7 +763,6 @@
 			<baseHungerRate>2.5</baseHungerRate>
 			<baseHealthScale>0.2</baseHealthScale>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.99</wildness>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>

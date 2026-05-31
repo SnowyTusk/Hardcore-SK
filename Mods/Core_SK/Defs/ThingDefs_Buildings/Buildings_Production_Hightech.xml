@@ -1787,6 +1787,9 @@
       <li Class="CompProperties_ReportWorkSpeed">
         <workSpeedStat>WorkTableWorkSpeedFactor</workSpeedStat>
       </li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>GeothermalPlant_Ambience</sound>
+			</li>
 		</comps>
 		<placeWorkers>
 			<li>PlaceWorker_ShowFacilitiesConnections</li>
@@ -1794,7 +1797,6 @@
 		</placeWorkers>
 		<building>
 			<heatPerTickWhileWorking>0.7</heatPerTickWhileWorking>
-			<soundAmbient>GeothermalPlant_Ambience</soundAmbient>
 			<wantsHopperAdjacent>true</wantsHopperAdjacent>
 		</building>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
@@ -1904,6 +1906,9 @@
 				<heatPushMaxTemperature>1500</heatPushMaxTemperature>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AmbientSound">
+				<sound>GeothermalPlant_Ambience</sound>
+			</li>
 		</comps>
 		<size>(3,3)</size>
 		<stuffCategories>
@@ -1917,7 +1922,6 @@
 			<Mechanism>15</Mechanism>
 		</costList>
 		<building>
-			<soundAmbient>GeothermalPlant_Ambience</soundAmbient>
 			<wantsHopperAdjacent>true</wantsHopperAdjacent>
 		</building>
 		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
@@ -2905,10 +2909,12 @@
 			</li>
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AmbientSound">
+				<sound>MatterFab</sound>
+			</li>
 		</comps>
 		<building>
 			<heatPerTickWhileWorking>1.5</heatPerTickWhileWorking>
-			<soundAmbient>MatterFab</soundAmbient>
 		</building>
 		<researchPrerequisites>
 			<li>Super_matter_E2</li>
@@ -2976,9 +2982,11 @@
 				<heatPushMaxTemperature>1500</heatPushMaxTemperature>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AmbientSound">
+				<sound>MatterFab</sound>
+			</li>
 		</comps>
 		<building>
-			<soundAmbient>MatterFab</soundAmbient>
 			<wantsHopperAdjacent>true</wantsHopperAdjacent>
 		</building>
 		<researchPrerequisites>

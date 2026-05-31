@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<ThingDef ParentName="SK_AnimalThingBase">
 		<defName>SmilodonPop</defName>
@@ -11,6 +11,7 @@ Adaptions of the bone-structure in the legs further hint on S. Populator having 
 
 Tribal cultures on planets where a wild population could establish itself, worship S. Populator as a harbinger of death, a powerful totem that bestows not only physical prowess, but also a to others sometimes uncanny covert- and relentlessness. Those cultures also pass on fairy tales about heroic Sabretooth-Veterans that are not only a terrifying sight to behold, but also seem to show an almost human spark of cognition, not to say "intelligence", sometimes even to the point of attributing to them the ability of speech.</description>
 		<statBases>
+			<Wildness>0.84</Wildness>
 			<Mass>90</Mass>
 			<MoveSpeed>7.8</MoveSpeed>
 			<ComfyTemperatureMin>-40</ComfyTemperatureMin>
@@ -85,7 +86,6 @@ Tribal cultures on planets where a wild population could establish itself, worsh
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Panthera</leatherDef>
-			<wildness>0.84</wildness>
 			<trainability>Intermediate</trainability>
 			<manhunterOnTameFailChance>0.60</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>

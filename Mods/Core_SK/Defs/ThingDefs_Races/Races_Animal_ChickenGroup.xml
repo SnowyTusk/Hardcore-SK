@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 	<!-- ======================= Chicken =============================== -->
@@ -9,6 +9,7 @@
 		<devNote>chicken-1</devNote>
 		<description>The most traditional farm bird, the chicken is raised for its eggs and meat. It grows very quickly and lays eggs very often.</description>
 		<statBases>
+			<Wildness>0</Wildness>
 			<Mass>3</Mass>
 			<MoveSpeed>2.2</MoveSpeed>
 			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
@@ -71,7 +72,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Bird</leatherDef>
 			<trainability>None</trainability>
-			<wildness>0</wildness>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<roamMtbDays>7</roamMtbDays>
@@ -208,6 +208,7 @@
 		<devNote>chicken-1</devNote>
 		<description>A very common type of farm bird, also appearing in the wild, the duck is raised for its delicious meat. It grows quick but lays eggs quite rarely.</description>
 		<statBases>
+			<Wildness>0</Wildness>
 			<MoveSpeed>2.1</MoveSpeed>
 			<MarketValue>90</MarketValue>
 			<LeatherAmount>0</LeatherAmount>
@@ -271,7 +272,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Bird</leatherDef>
 			<trainability>None</trainability>
-			<wildness>0</wildness>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<roamMtbDays>7</roamMtbDays>
@@ -386,6 +386,7 @@
 		<devNote>chicken-1</devNote>
 		<description>A short, fat, flightless bird known for its hilarious 'gobbling' call. It has been long domesticated, but also lives in the wild.</description>
 		<statBases>
+			<Wildness>0.45</Wildness>
 			<MoveSpeed>3.8</MoveSpeed>
 			<Mass>8.3</Mass>
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
@@ -401,7 +402,6 @@
 			<baseHungerRate>0.3</baseHungerRate>
 			<baseHealthScale>0.7</baseHealthScale>
 			<foodType>VegetarianRoughAnimal</foodType>
-			<wildness>0.45</wildness>
 			<roamMtbDays>7</roamMtbDays>
 			<trainability>None</trainability>
 			<lifeExpectancy>9</lifeExpectancy>
@@ -526,6 +526,7 @@
 		<devNote>chicken-1</devNote>
 		<description>A domesticated bird kept by humans as poultry for it's eggs and meat. Lays eggs very often, however they take a long time to hatch.</description>
 		<statBases>
+			<Wildness>0.6</Wildness>
 			<MoveSpeed>2.3</MoveSpeed>
 			<MarketValue>120</MarketValue>
 			<LeatherAmount>36</LeatherAmount>
@@ -589,7 +590,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Bird</leatherDef>
 			<trainability>Advanced</trainability>
-			<wildness>0.6</wildness>
 			<roamMtbDays>7</roamMtbDays>
 			<mateMtbHours>8</mateMtbHours>
 			<lifeExpectancy>8</lifeExpectancy>

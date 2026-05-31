@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ====================================================== -->
 	<ThingDef ParentName="SK_AnimalThingBase" Name="InstectoidBase" Abstract="True">
@@ -41,6 +41,7 @@
 		<label>antis</label>
 		<description>A quiet stalker and merciless killer, the Antis (ant mantis) is a warrior caste of the insectoid hive. This species was created to fight the Mechanoid invasion, but poses a danger to people, too. It is a social creature that cannot reproduce individually.</description>
 		<statBases>
+			<Wildness>0.9</Wildness>
 			<Mass>50</Mass>
 			<MoveSpeed>6.6</MoveSpeed>
 			<ArmorRating_Sharp>1</ArmorRating_Sharp>
@@ -150,7 +151,6 @@
 			<useMeatFrom>Megaspider</useMeatFrom>
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
-			<wildness>0.9</wildness>
 			<manhunterOnTameFailChance>0.4</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.3</manhunterOnDamageChance>
 			<lifeExpectancy>12</lifeExpectancy>
@@ -243,6 +243,7 @@
 		<label>gnawler</label>
 		<description>Gnawlers are a "grunt" caste of the insectoid hive. They are much smaller than the "warrior" caste and isn't particular dangerous when alone. Gnawlers can be very dangerous when they form into packs. It is a social creature that cannot reproduce individually.</description>
 		<statBases>
+			<Wildness>0.9</Wildness>
 			<Mass>90</Mass>
 			<MoveSpeed>6.4</MoveSpeed>
 			<ArmorRating_Sharp>2.2</ArmorRating_Sharp>
@@ -337,7 +338,6 @@
 			<gestationPeriodDays>12</gestationPeriodDays>
 			<trainability>Advanced</trainability>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.9</wildness>
 			<manhunterOnTameFailChance>0.4</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.3</manhunterOnDamageChance>
 			<lifeExpectancy>12</lifeExpectancy>

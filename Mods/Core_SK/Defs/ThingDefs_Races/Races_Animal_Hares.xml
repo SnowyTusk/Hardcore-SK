@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== Hares ============================ -->
 	<ThingDef Abstract="True" ParentName="SK_AnimalThingBase" Name="SK_HareThingBase">
 		<devNote>squirrel-1</devNote>
 		<statBases>
+			<Wildness>0.75</Wildness>
 			<Mass>1.5</Mass>
 			<MoveSpeed>7.1</MoveSpeed>
 			<ComfyTemperatureMin>-30</ComfyTemperatureMin>
@@ -44,7 +45,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.75</wildness>
 			<trainability>None</trainability>
 			<petness>0.08</petness>
 			<mateMtbHours>8</mateMtbHours>

@@ -9,6 +9,7 @@
 		<devNote>squirrel-1</devNote>
 		<description>A toxin-adapted variant of the common rat. Waste rats have evolved to be pollution-resistant, as well as larger, tougher, and more aggressive than standard rats. Their bite infects their attacker with toxic buildup.</description>
 		<statBases>
+			<Wildness>0.64</Wildness>
 			<Mass>1.5</Mass>
 			<MoveSpeed>3.9</MoveSpeed>
 			<MinimumHandlingSkill>5</MinimumHandlingSkill>
@@ -76,7 +77,6 @@
 			<foodType>OmnivoreRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.64</wildness>
 			<trainability>None</trainability>
 			<petness>0.15</petness>
 			<lifeExpectancy>6</lifeExpectancy>
@@ -183,6 +183,7 @@
 		<devNote>cow-1</devNote>
 		<description>A pollution-adapted cousin of the boomalope, the toxalope grows toxic pouches on its back. When it dies, the toxic material explodes and produces a deadly toxic cloud. Unlike the boomalope, the toxalope cannot be milked.</description>
 		<statBases>
+			<Wildness>0.65</Wildness>
 			<Mass>60</Mass>
 			<MoveSpeed>2.6</MoveSpeed>
 			<MarketValue>250</MarketValue>
@@ -254,7 +255,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Plain</leatherDef>
-			<wildness>0.65</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<canBePredatorPrey>false</canBePredatorPrey>
 			<gestationPeriodDays>6.66</gestationPeriodDays>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ThingDef Name="PowerFueled" ParentName="StandartBuilding" Abstract="True">
@@ -50,8 +50,7 @@
 			<Flammability>1.0</Flammability>
 			<Beauty>-2</Beauty>
 		</statBases>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Wire>1</Wire>
 		</costList>
 		<comps>
@@ -117,8 +116,7 @@
 			<Flammability>1.0</Flammability>
 			<Beauty>-2</Beauty>
 		</statBases>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Wire>2</Wire>
 		</costList>
 		<comps>
@@ -183,8 +181,7 @@
 			<Beauty>-4</Beauty>
 		</statBases>
 		<description>A set of heavy electrical cables for moving power around. They are very strong and non-flammable.</description>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Wire>1</Wire>
 			<MagneticMaterial>1</MagneticMaterial>
 		</costList>
@@ -252,8 +249,7 @@
 			<Beauty>0</Beauty>
 		</statBases>
 		<description>A set of electrical cables for moving power around. This one is hidden in the ground.</description>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Wire>1</Wire>
 			<ConcreteResource>1</ConcreteResource>
 		</costList>
@@ -315,8 +311,7 @@
 			<Beauty>-2</Beauty>
 			<Mass>30</Mass>
 		</statBases>
-		<placingDraggableDimensions>0</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Wire>3</Wire>
 			<ComponentIndustrial>2</ComponentIndustrial>
 			<ElectronicComponents>1</ElectronicComponents>
@@ -373,8 +368,7 @@
 			<Beauty>-2</Beauty>
 			<Mass>30</Mass>
 		</statBases>
-		<placingDraggableDimensions>0</placingDraggableDimensions>
-		<costList>
+<costList>
 			<ComponentIndustrial>3</ComponentIndustrial>
 			<ElectronicComponents>1</ElectronicComponents>
 		</costList>
@@ -429,8 +423,7 @@
 			<Mass>30</Mass>
 		</statBases>
 		<canOverlapZones>false</canOverlapZones>
-		<placingDraggableDimensions>0</placingDraggableDimensions>
-		<costList>
+<costList>
 			<Plastic>10</Plastic>
 			<ComponentIndustrial>5</ComponentIndustrial>
 			<ElectronicComponents>2</ElectronicComponents>
@@ -1379,6 +1372,9 @@
 					<li>EMP</li>
 				</affectedDamageDefs>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>GeothermalPlant_Ambience</sound>
+			</li>
 		</comps>
 		<rotatable>false</rotatable>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
@@ -1389,7 +1385,6 @@
 		</placeWorkers>
 		<building>
 			<ai_chillDestination>false</ai_chillDestination>
-			<soundAmbient>GeothermalPlant_Ambience</soundAmbient>
 			<destroySound>BuildingDestroyed_Metal_Big</destroySound>
 		</building>
 		<canOverlapZones>false</canOverlapZones>
@@ -1536,6 +1531,9 @@
 					<li>EMP</li>
 				</affectedDamageDefs>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>GeothermalPlant_Ambience</sound>
+			</li>
 		</comps>
 		<rotatable>true</rotatable>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
@@ -1545,7 +1543,6 @@
 			<li>SK.PlaceWorker_OnlyOnThing</li>
 		</placeWorkers>
 		<building>
-			<soundAmbient>GeothermalPlant_Ambience</soundAmbient>
 			<canPlaceOverWall>true</canPlaceOverWall>
 			<isEdifice>false</isEdifice>
 		</building>
@@ -1582,7 +1579,6 @@
 		<description>A Nuclear Power Plant with 24,000 W max. power output. Requires a hopper with Enriched Uranium as a fuel source. WARNING: In case of a nuclear meltdown, build walls around the debris to contain the radiation!</description>
 		<size>(6,6)</size>
 		<building>
-			<soundAmbient>MatterFab</soundAmbient>
 		</building>
 		<costList>
 			<ReinforcedConcrete>600</ReinforcedConcrete>
@@ -1628,6 +1624,9 @@
 						<li>HEU</li>
 					</thingDefs>
 				</fuelFilter>
+			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>MatterFab</sound>
 			</li>
 		</comps>
 		<placeWorkers>
@@ -1815,13 +1814,15 @@
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
 			<li Class="CompProperties_Flickable" />
+			<li Class="CompProperties_AmbientSound">
+				<sound>XITurbine</sound>
+			</li>
 		</comps>
 		<rotatable>false</rotatable>
 		<canOverlapZones>false</canOverlapZones>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>Power</designationCategory>
 		<building>
-			<soundAmbient>XITurbine</soundAmbient>
 		</building>
 		<researchPrerequisites>
 			<li>Renewable_energy_D3</li>
@@ -1914,6 +1915,9 @@
 					<li>EMP</li>
 				</affectedDamageDefs>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>PlasmaTurbine</sound>
+			</li>
 		</comps>
 		<rotatable>false</rotatable>
 		<designationCategory>Power</designationCategory>
@@ -1923,7 +1927,6 @@
 			<li>SK.PlaceWorker_NoNearPlasmaGeothermalPlant</li>
 		</placeWorkers>
 		<building>
-			<soundAmbient>PlasmaTurbine</soundAmbient>
 		</building>
 		<researchPrerequisites>
 			<li>Generators_D1</li>
@@ -1987,13 +1990,15 @@
 					<li>EMP</li>
 				</affectedDamageDefs>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>PlasmaTurbine</sound>
+			</li>
 		</comps>
 		<rotatable>false</rotatable>
 		<canOverlapZones>false</canOverlapZones>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>Power</designationCategory>
 		<building>
-			<soundAmbient>PlasmaTurbine</soundAmbient>
 		</building>
 		<placeWorkers>
 			<li>SK.PlaceWorker_PGNearPlasmaGeothermalPlant</li>
@@ -2067,6 +2072,9 @@
 					<li>EMP</li>
 				</affectedDamageDefs>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>XITurbine</sound>
+			</li>
 		</comps>
 		<placeWorkers>
 			<li>SK.PlaceWorker_OnlyOnThing</li>
@@ -2076,7 +2084,6 @@
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>Power</designationCategory>
 		<building>
-			<soundAmbient>XITurbine</soundAmbient>
 		</building>
 		<researchPrerequisites>
 			<li>Generators_D2</li>
@@ -2159,10 +2166,12 @@
 					<li>EMP</li>
 				</affectedDamageDefs>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>PlasmaTurbine</sound>
+			</li>
 		</comps>
 		<designationCategory>Power</designationCategory>
 		<building>
-			<soundAmbient>PlasmaTurbine</soundAmbient>
 		</building>
 		<researchPrerequisites>
 			<li>Generators_E1</li>

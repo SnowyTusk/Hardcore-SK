@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== BigCats ============================ -->
 	<ThingDef ParentName="SK_AnimalThingBase" Name="SK_BigCatThingBase" Abstract="True">
 		<devNote>warg-1</devNote>
 		<statBases>
+			<Wildness>0.80</Wildness>
 			<Mass>110</Mass>
 			<MoveSpeed>7.8</MoveSpeed>
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
@@ -95,7 +96,6 @@
 			<baseHealthScale>1.8</baseHealthScale>
 			<foodType>CarnivoreAnimal,  CarnivoreAnimalStrict, OvivoreAnimal</foodType>
 			<nuzzleMtbHours>36</nuzzleMtbHours>
-			<wildness>0.80</wildness>
 			<leatherDef>Leather_Panthera</leatherDef>
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<trainability>Advanced</trainability>
@@ -278,6 +278,7 @@
 		<devNote>warg-1</devNote>
 		<description>A wildcat larger than a housecat, but smaller than a cougar. Lynxes survive on a diet of small birds and animals. Their very warm fur keeps them safe from the brutally cold temperatures of their northern territories.</description>
 		<statBases>
+			<Wildness>0.80</Wildness>
 			<Mass>80</Mass>
 			<MoveSpeed>7.8</MoveSpeed>
 			<ComfyTemperatureMin>-52</ComfyTemperatureMin>
@@ -369,7 +370,6 @@
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Panthera</leatherDef>
-			<wildness>0.80</wildness>
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.60</manhunterOnDamageChance>
 			<gestationPeriodDays>10</gestationPeriodDays>
@@ -468,6 +468,7 @@
 		<devNote>warg-1</devNote>
 		<description>The tiger is the largest cat species, most recognisable for their pattern of dark vertical stripes on reddish-orange fur with a lighter underside. Tigers are apex predators, primarily preying on ungulates such as deer and bovids. They are territorial and generally solitary but social animals, often requiring large contiguous areas of habitat that support their prey requirements.</description>
 		<statBases>
+			<Wildness>0.85</Wildness>
 			<Mass>130</Mass>
 			<MoveSpeed>7.10</MoveSpeed>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
@@ -559,7 +560,6 @@
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Panthera</leatherDef>
 			<gestationPeriodDays>12</gestationPeriodDays>			
-			<wildness>0.85</wildness>
 			<manhunterOnDamageChance>0.8</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
 			<nuzzleMtbHours>24</nuzzleMtbHours>
@@ -663,6 +663,7 @@
 		<devNote>warg-1</devNote>
 		<description>The white tiger is a pigmentation variant of the tiger. The white tigers are distinctive due to the color of their fur. The white fur caused by a lack of the pigment pheomelanin, which is found in tigers with orange color fur.</description>
 		<statBases>
+			<Wildness>0.85</Wildness>
 			<Mass>125</Mass>
 			<MoveSpeed>7.30</MoveSpeed>
 			<ComfyTemperatureMin>-36</ComfyTemperatureMin>
@@ -754,7 +755,6 @@
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Panthera</leatherDef>
 			<gestationPeriodDays>12</gestationPeriodDays>			
-			<wildness>0.85</wildness>
 			<manhunterOnDamageChance>0.9</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
 			<nuzzleMtbHours>24</nuzzleMtbHours>

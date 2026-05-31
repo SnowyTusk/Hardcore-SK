@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== Arid ============================ -->
 	<ThingDef ParentName="SK_AnimalThingBase">
@@ -7,6 +7,7 @@
 		<devNote>cow-1</devNote>
 		<description>A large herding herbivore descended from buffalo and adapted for both cold and warm environments. While enraged muffalo are deadly, tamed muffalo are quite docile and can be used as pack animals.\n\nNobody is quite sure why they're blue - it might even be some early genetic modification test that just never got changed.</description>
 		<statBases>
+			<Wildness>0.5</Wildness>
 			<MoveSpeed>4.3</MoveSpeed>
 			<ComfyTemperatureMin>-70</ComfyTemperatureMin>
 			<ComfyTemperatureMax>45</ComfyTemperatureMax>
@@ -118,7 +119,6 @@
 			<meatLabel>prime meat</meatLabel>
 			<manhunterOnDamageChance>0.15</manhunterOnDamageChance>
 			<gestationPeriodDays>6.66</gestationPeriodDays>
-			<wildness>0.5</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<trainability>Intermediate</trainability>
 			<nuzzleMtbHours>60</nuzzleMtbHours>
@@ -247,6 +247,7 @@
 		<devNote>pig-1</devNote>
 		<description>A small, extremely quick antelope known for its amazingly long leap.</description>
 		<statBases>
+			<Wildness>0.75</Wildness>
 			<Mass>80</Mass>
 			<MoveSpeed>8.8</MoveSpeed>
 			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
@@ -311,7 +312,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Muffalo</useMeatFrom>
 			<leatherDef>Leather_Plain</leatherDef>
-			<wildness>0.75</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<gestationPeriodDays>5.661</gestationPeriodDays>
 			<lifeExpectancy>12</lifeExpectancy>
@@ -406,6 +406,7 @@
 		<devNote>squirrel-1</devNote>
 		<description>These large lizards normally feed on plant matter. However, when angered, their tough hide and sharp claws make them quite dangerous.\n\nResting iguanas hold their heads high, giving them an amusing 'proud' look. But they're not proud; they're just trying to see predators so they don't get eaten.</description>
 		<statBases>
+			<Wildness>0.45</Wildness>
 			<Mass>50</Mass>
 			<MoveSpeed>3.4</MoveSpeed>
 			<ComfyTemperatureMin>0</ComfyTemperatureMin>
@@ -493,7 +494,6 @@
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Lizard</leatherDef>
-			<wildness>0.45</wildness>
 			<trainability>None</trainability>
 			<petness>0.15</petness>
 			<nuzzleMtbHours>60</nuzzleMtbHours>
@@ -594,6 +594,7 @@
 		<devNote>cow-1</devNote>
 		<description>A large land mammal adapted to arid environments. Domesticated since ancient times, its wool and leather are both exceptionally good at insulating against the desert heat, and its milk is quite nourishing. It can be used as a pack animal, but its bouncing gait makes it too uncomfortable to ride for any distance.\n\nBy storing water in its large humps and reclaiming moisture from its breath as it exhales, it can go weeks without drinking.</description>
 		<statBases>
+			<Wildness>0.25</Wildness>
 			<Mass>120</Mass>
 			<MoveSpeed>4.3</MoveSpeed>
 			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
@@ -676,7 +677,6 @@
 			<leatherDef>Leather_Heavy</leatherDef>
 			<manhunterOnTameFailChance>0.05</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.05</manhunterOnDamageChance>
-			<wildness>0.25</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<trainability>Intermediate</trainability>
 			<nuzzleMtbHours>60</nuzzleMtbHours>
@@ -787,6 +787,7 @@
 		<devNote>cow-1</devNote>
 		<description>A buffalo is a larger variation of muffalo that has survived the harsh landscape of a rimworld. They are known for their thick, brown wool, and the male's distinguished frontal tusks. They can be somewhat aggressive if you get too close.</description>
 		<statBases>
+			<Wildness>0.6</Wildness>
 			<Mass>155</Mass>
 			<MoveSpeed>4.35</MoveSpeed>
 			<ComfyTemperatureMin>-55</ComfyTemperatureMin>
@@ -889,7 +890,6 @@
 			<leatherDef>Leather_Plain</leatherDef>
 			<trainability>Intermediate</trainability>
 			<gestationPeriodDays>6.66</gestationPeriodDays>
-			<wildness>0.6</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<manhunterOnDamageChance>0.2</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0.1</manhunterOnTameFailChance>
@@ -1026,6 +1026,7 @@
 		<devNote>sheep</devNote>
 		<description>The thick wool on these rams makes them very common sight in cold climates. They are known for their ability to climb nearly vertical, sheer cliff faces. They have no fear of falling.</description>
 		<statBases>
+			<Wildness>0.05</Wildness>
 			<Mass>40</Mass>
 			<MoveSpeed>5.15</MoveSpeed>
 			<ComfyTemperatureMin>-40</ComfyTemperatureMin>
@@ -1071,7 +1072,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Plain</leatherDef>
-			<wildness>0.05</wildness>
 			<roamMtbDays>5</roamMtbDays>
 			<trainability>None</trainability>
 			<manhunterOnDamageChance>0.025</manhunterOnDamageChance>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== Rodentlike ============================ -->
 	<ThingDef ParentName="SK_AnimalThingBase">
@@ -7,6 +7,7 @@
 		<devNote>squirrel</devNote>
 		<description>One of the many hardy rodent species that follows humankind everywhere it spreads. Squirrels are distinguished by their bushy tails, which they use as umbrellas in bad weather.</description>
 		<statBases>
+			<Wildness>0.75</Wildness>
 			<Mass>1</Mass>
 			<MoveSpeed>5.5</MoveSpeed>
 			<ComfyTemperatureMin>-40</ComfyTemperatureMin>
@@ -74,7 +75,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.75</wildness>
 			<trainability>None</trainability>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<gestationPeriodDays>5.661</gestationPeriodDays>
@@ -167,6 +167,7 @@
 		<devNote>misc</devNote>
 		<description>A large beaver derivative genetically engineered to harvest wood with machine-like efficiency. In the absence of specialized feed, these animals will enter a manic state that compels them to eat trees whole.</description>
 		<statBases>
+			<Wildness>0.72</Wildness>
 			<Mass>5</Mass>
 			<MoveSpeed>4.10</MoveSpeed>
 			<ComfyTemperatureMin>-45</ComfyTemperatureMin>
@@ -232,7 +233,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
 			<foodType>DendrovoreAnimal</foodType>
-			<wildness>0.72</wildness>
 			<trainability>Intermediate</trainability>
 			<gestationPeriodDays>8.5</gestationPeriodDays>
 			<manhunterOnTameFailChance>0.10</manhunterOnTameFailChance>
@@ -339,6 +339,7 @@
 		<devNote>sheep-1</devNote>
 		<description>The largest natural rodent, the capybara is well-adapted for steaming jungle environments.</description>
 		<statBases>
+			<Wildness>0.55</Wildness>
 			<Mass>8</Mass>
 			<MoveSpeed>3.6</MoveSpeed>
 			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
@@ -405,7 +406,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.55</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<petness>0.08</petness>
 			<trainability>Intermediate</trainability>
@@ -547,6 +547,7 @@
 		<devNote>pig-1</devNote>
 		<description>A small, nimble rodent. Its fur is softer than just about anything in the universe, making it very valuable as a trade good.</description>
 		<statBases>
+			<Wildness>0.50</Wildness>
 			<Mass>2</Mass>
 			<MoveSpeed>3.4</MoveSpeed>
 			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
@@ -612,7 +613,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Chinchilla</leatherDef>
-			<wildness>0.50</wildness>
 			<roamMtbDays>2</roamMtbDays>
 			<trainability>None</trainability>
 			<mateMtbHours>8</mateMtbHours>
@@ -716,6 +716,7 @@
 		<devNote>squirrel-1</devNote>
 		<description>Either by deliberate genetic weaponization, or as an unusual defense mechanism, these rodent-like creatures create a powerful fire-starting explosion when killed.</description>
 		<statBases>
+			<Wildness>0.75</Wildness>
 			<Mass>4</Mass>
 			<MoveSpeed>5.5</MoveSpeed>
 			<ComfyTemperatureMin>-30</ComfyTemperatureMin>
@@ -792,7 +793,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Boomanimal</leatherDef>
 			<executionRange>4</executionRange>
-			<wildness>0.75</wildness>
 			<trainability>Intermediate</trainability>
 			<petness>0.20</petness>
 			<mateMtbHours>8</mateMtbHours>
@@ -907,6 +907,7 @@
 		<devNote>squirrel-1</devNote>
 		<description>A small, hardy animal that ranges wide across forests and shrubland. Eats almost anything.</description>
 		<statBases>
+			<Wildness>0.75</Wildness>
 			<Mass>1</Mass>
 			<MoveSpeed>3.7</MoveSpeed>
 			<ComfyTemperatureMin>-35</ComfyTemperatureMin>
@@ -971,7 +972,6 @@
 			<foodType>OmnivoreRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.75</wildness>
 			<mateMtbHours>8</mateMtbHours>
 			<gestationPeriodDays>5.661</gestationPeriodDays>
 			<litterSizeCurve>
@@ -1091,6 +1091,7 @@
 		<devNote>squirrel-1</devNote>
 		<description>A rodent famous for soiling kitchens and spreading disease. Eats almost anything; lives almost anywhere.</description>
 		<statBases>
+			<Wildness>0.50</Wildness>
 			<Mass>0.7</Mass>
 			<MoveSpeed>3.8</MoveSpeed>
 			<ComfyTemperatureMin>-30</ComfyTemperatureMin>
@@ -1158,7 +1159,6 @@
 			<foodType>OmnivoreRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.50</wildness>
 			<trainability>None</trainability>
 			<petness>0.15</petness>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
@@ -1257,6 +1257,7 @@
 		<devNote>squirrel-1</devNote>
 		<description>A small rodent famous for its ability to over-stuff its cheeks with an absurd amount of food.</description>
 		<statBases>
+			<Wildness>0.50</Wildness>
 			<Mass>0.5</Mass>
 			<MoveSpeed>6.2</MoveSpeed>
 			<ComfyTemperatureMin>-30</ComfyTemperatureMin>
@@ -1321,7 +1322,6 @@
 			<foodType>VegetarianRoughAnimal</foodType>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
-			<wildness>0.50</wildness>
 			<petness>0.15</petness>
 			<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>

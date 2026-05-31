@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 	<ThingDef ParentName="SK_AnimalThingBase">
@@ -6,6 +6,7 @@
 		<label>snork</label>
 		<description>There's a distinct resemblance between snorks and walruses but it's impossible to tell which came first as lot of the datalogs of Earthen fauna has been poorly kept and corrupted. Their tusks are a very high demand luxury item.</description>
 		<statBases>
+			<Wildness>0.55</Wildness>
 			<Mass>140</Mass>
 			<MoveSpeed>2.30</MoveSpeed>
 			<ComfyTemperatureMin>-80</ComfyTemperatureMin>
@@ -52,7 +53,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Heavy</leatherDef>
 			<gestationPeriodDays>8</gestationPeriodDays>
-			<wildness>0.55</wildness>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
 			<nuzzleMtbHours>60</nuzzleMtbHours>
 			<lifeExpectancy>15</lifeExpectancy>
@@ -139,6 +139,7 @@
 		<label>terramorph</label>
 		<description>Terramorphs are a type of large beetle with a pair of sharp tusks, thick chitin plating and a toxic bite. They are well adapted to survive in extreme temperatures, be it glacial environments or scorching deserts.</description>
 		<statBases>
+			<Wildness>0.92</Wildness>
 			<Mass>170</Mass>
 			<MoveSpeed>2.4</MoveSpeed>
 			<ArmorRating_Blunt>7</ArmorRating_Blunt>
@@ -204,7 +205,6 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.92</wildness>
 			<trainability>Intermediate</trainability>
 			<manhunterOnTameFailChance>0.6</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.8</manhunterOnDamageChance>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<ThingDef ParentName="SK_AnimalThingBase" Name="SK_BigBirdThingBase" Abstract="True">
 		<devNote>chicken-1</devNote>
@@ -50,6 +50,7 @@
 		<label>ostrich</label>
 		<description>The largest unmodified bird species, ostriches are known for their fast run, huge eggs, and powerful kick.</description>
 		<statBases>
+			<Wildness>0.9</Wildness>
 			<MoveSpeed>7.0</MoveSpeed>
 			<Mass>111</Mass>
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
@@ -65,7 +66,6 @@
 			<baseHungerRate>0.4</baseHungerRate>
 			<baseHealthScale>1.3</baseHealthScale>
 			<foodType>VegetarianRoughAnimal</foodType>
-			<wildness>0.9</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<lifeExpectancy>45</lifeExpectancy>			
 			<useMeatFrom>Elephant</useMeatFrom>
@@ -207,6 +207,7 @@
 		<label>emu</label>
 		<description>A large flightless bird with beady eyes on its ugly face. With its bad attitude, it is the jerk of the natural world.</description>
 		<statBases>
+			<Wildness>0.90</Wildness>
 			<MoveSpeed>5.5</MoveSpeed>
 			<Mass>43</Mass>
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
@@ -222,7 +223,6 @@
 			<baseHungerRate>0.5</baseHungerRate>
 			<baseHealthScale>1.0</baseHealthScale>
 			<foodType>VegetarianRoughAnimal</foodType>
-			<wildness>0.90</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<lifeExpectancy>45</lifeExpectancy>
@@ -357,6 +357,7 @@
 		<label>cassowary</label>
 		<description>A large flightless bird with brightly-colored feathers. While it looks beautiful, its kick is vicious. It's known for being quick to aggression when harmed by violence or confronted by incompetent animal tamers.</description>
 		<statBases>
+			<Wildness>0.80</Wildness>
 			<MoveSpeed>4.9</MoveSpeed>
 			<Mass>55</Mass>
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
@@ -372,7 +373,6 @@
 			<baseHungerRate>0.4</baseHungerRate>
 			<baseHealthScale>0.9</baseHealthScale>
 			<foodType>VegetarianRoughAnimal</foodType>
-			<wildness>0.80</wildness>
 			<roamMtbDays>3</roamMtbDays>
 			<lifeExpectancy>45</lifeExpectancy>
 			<useMeatFrom>Elephant</useMeatFrom>

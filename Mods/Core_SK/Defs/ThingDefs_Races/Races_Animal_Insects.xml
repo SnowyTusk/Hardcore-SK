@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== Insects ============================ -->
 	<ThingDef Abstract="True" ParentName="SK_AnimalThingBase" Name="SK_InsectThingBase">
@@ -45,6 +45,7 @@
 		<label>Megascarab</label>
 		<description>A large, genetically-engineered beetle. What was once the worker caste of an artifical ecosystem of insectoids designed to fight Mechanoid invasions, it is now usually seen without its deadlier insectoid cousins. Still, its size and hard shell make it dangerous when it attacks. An eusocial creature, it cannot reproduce individually.</description>
 		<statBases>
+			<Wildness>0.82</Wildness>
 			<Mass>15</Mass>
 			<MoveSpeed>4.1</MoveSpeed>
 			<ArmorRating_Blunt>1.5</ArmorRating_Blunt>
@@ -98,7 +99,6 @@
 			<baseHungerRate>0.4</baseHungerRate>
 			<baseHealthScale>0.75</baseHealthScale>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.82</wildness>
 			<trainability>Intermediate</trainability>
 			<lifeExpectancy>10</lifeExpectancy>
 			<lifeStageAges>
@@ -214,6 +214,7 @@
 		<label>Spelopede</label>
 		<description>A medium-sized bioengineered bug the size of a sheep. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its claws.</description>
 		<statBases>
+			<Wildness>0.82</Wildness>
 			<Mass>80</Mass>
 			<MoveSpeed>3.8</MoveSpeed>
 			<ComfyTemperatureMin>-25</ComfyTemperatureMin>
@@ -267,7 +268,6 @@
 			<baseHealthScale>2.25</baseHealthScale>
 			<useMeatFrom>Megaspider</useMeatFrom>
 			<gestationPeriodDays>12</gestationPeriodDays>
-			<wildness>0.82</wildness>
 			<trainability>Intermediate</trainability>
 			<lifeExpectancy>6</lifeExpectancy>
 			<lifeStageAges>
@@ -380,6 +380,7 @@
 		<label>megaspider</label>
 		<description>Not actually a spider, the megaspider is a genetically-engineered giant insectoid the size of a bear. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long deadly ripper-blades make it deadly.</description>
 		<statBases>
+			<Wildness>0.9</Wildness>
 			<Mass>140</Mass>
 			<MoveSpeed>3.5</MoveSpeed>
 			<ComfyTemperatureMin>-40</ComfyTemperatureMin>
@@ -443,7 +444,6 @@
 			<baseHealthScale>3.4</baseHealthScale>
 			<gestationPeriodDays>7</gestationPeriodDays>
 			<meatLabel>insect meat</meatLabel>
-			<wildness>0.9</wildness>
 			<lifeExpectancy>6</lifeExpectancy>
 			<trainability>Intermediate</trainability>
 			<lifeStageAges>
@@ -557,6 +557,7 @@
 		<label>Scorpion</label>
 		<description>Scorpions are predatory arachnids with eight legs. The two frontal legs consist of a pair of sharp, grasping claws. They have a segmented tail that ends with a venomous stinger.</description>
 		<statBases>
+			<Wildness>0.9</Wildness>
 			<Mass>120</Mass>
 			<MoveSpeed>2.8</MoveSpeed>
 			<ArmorRating_Blunt>8</ArmorRating_Blunt>
@@ -617,7 +618,6 @@
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.9</wildness>
 			<trainability>Intermediate</trainability>
 			<gestationPeriodDays>14</gestationPeriodDays>
 			<manhunterOnTameFailChance>0.35</manhunterOnTameFailChance>

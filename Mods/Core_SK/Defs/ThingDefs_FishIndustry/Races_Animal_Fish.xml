@@ -1,8 +1,9 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Defs>
 
 	<ThingDef ParentName="SK_AnimalThingBase" Name="FishThingBase" Abstract="True">
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<LeatherAmount>25</LeatherAmount>
 			<MeatAmount>70</MeatAmount>
             <MoveSpeed>0.01</MoveSpeed>
@@ -17,7 +18,6 @@
 			<nameOnTameChance>0</nameOnTameChance>
 			<trainability>None</trainability>
 			<petness>0</petness>
-			<wildness>0.99</wildness>
 			<fleshType>Fish</fleshType>
             <soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
 			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
@@ -60,6 +60,7 @@
 		<label>hypnosquid</label>
 		<description>Hypnosquid can be found in swamps and shallow waters. This species of squid is very intelligent and beautiful. And who would want to catch it after that? You? You're a monster!</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>8</Mass>
@@ -77,7 +78,6 @@
 			<baseHungerRate>0.07</baseHungerRate>
 			<foodType>CarnivoreAnimal</foodType>
 			<meatLabel>Fish meat</meatLabel>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.005</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.25</manhunterOnDamageChance>
 			<gestationPeriodDays>22.0</gestationPeriodDays>
@@ -203,6 +203,7 @@
 		<label>saberfish</label>
 		<description>The saberfish, a marvel of aquatic absurdity, is nature's attempt at blending a sword and a fish – because who wouldn't want a fish armed with a blade? With its sleek body and fin-credible fencing skills, this underwater warrior is always ready for a duel or a daring seafood showdown.</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>30</Mass>
@@ -218,7 +219,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -324,6 +324,7 @@
 		<label>redfin tuna</label>
 		<description>Meet the redfin tuna, the ocean's fiery fashionista that makes waves with its scarlet scales. This fish is like the aquatic runway model, effortlessly flaunting its vibrant hue and leaving other fish in awe of its underwater couture. It's not just a tuna, it's a marine maestro in the art of crimson chic, proving that swimming in style is always on the menu beneath the waves.</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>14</Mass>
@@ -339,7 +340,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -436,6 +436,7 @@
 		<label>snackeral</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>2</Mass>
@@ -454,7 +455,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -592,6 +592,7 @@
 		<label>cuda</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>4</Mass>
@@ -607,7 +608,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -704,6 +704,7 @@
 		<label>ice flounder</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>7</Mass>
@@ -719,7 +720,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -821,6 +821,7 @@
 		<label>eel</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>4</Mass>
@@ -839,7 +840,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -956,6 +956,7 @@
 		<label>alligar</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>10</Mass>
@@ -975,7 +976,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -1080,6 +1080,7 @@
 		<label>breadmouth bass</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>8</Mass>
@@ -1098,7 +1099,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -1225,6 +1225,7 @@
 		<label>killer catfish</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>16</Mass>
@@ -1240,7 +1241,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -1343,6 +1343,7 @@
 		<label>death sturgeon</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-20</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>20</Mass>
@@ -1359,7 +1360,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -1464,6 +1464,7 @@
 		<label>sterling perch</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-20</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>2</Mass>
@@ -1479,7 +1480,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>
@@ -1599,6 +1599,7 @@
 		<label>pinstripe bass</label>
 		<description>lorem ipsum</description>
 		<statBases>
+			<Wildness>0.99</Wildness>
 			<ComfyTemperatureMin>-20</ComfyTemperatureMin>
 			<MarketValue>100</MarketValue>
 			<Mass>4</Mass>
@@ -1614,7 +1615,6 @@
 			<foodType>OmnivoreAnimal</foodType>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<meatColor>(221,123,23)</meatColor>
-			<wildness>0.99</wildness>
 			<manhunterOnTameFailChance>0.03</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<gestationPeriodDays>2.0</gestationPeriodDays>

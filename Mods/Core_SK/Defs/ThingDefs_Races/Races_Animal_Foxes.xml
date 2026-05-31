@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!--========================== Fox base ========================-->
 	<ThingDef Name="SK_ThingFoxBase" ParentName="SK_AnimalThingBase" Abstract="True">
 		<devNote>warg-1</devNote>
 		<statBases>
+			<Wildness>0.75</Wildness>
 			<Mass>7</Mass>
 			<MoveSpeed>6.6</MoveSpeed>
 			<ComfyTemperatureMin>-50</ComfyTemperatureMin>
@@ -84,7 +85,6 @@
 			<trainability>Advanced</trainability>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Fox</leatherDef>
-			<wildness>0.75</wildness>
 			<nuzzleMtbHours>36</nuzzleMtbHours>
 			<manhunterOnDamageChance>0.85</manhunterOnDamageChance>
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
