@@ -5,7 +5,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(CompDeepScanner), "DoFind")]
 internal class Patch_CompDeepScanner_DoFind
 {
 	private static bool Prefix(ref CompDeepScanner __instance, Pawn worker)

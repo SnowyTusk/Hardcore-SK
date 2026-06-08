@@ -61,8 +61,8 @@
 				<disabledOnUnpowered>true</disabledOnUnpowered>
 			</li>
 		</comps>
-		<building>
 		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<building>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>Production</designationCategory>
 		<researchPrerequisites>

@@ -3,8 +3,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(typeof(Hediff_Injury))]
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(Hediff_Injury), "PainOffset", MethodType.Getter)]
 public class Patch_Hediff_Injury_PainOffset
 {
 	private static bool Prefix(Hediff_Injury __instance, ref float __result)

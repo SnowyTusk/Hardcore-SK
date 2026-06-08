@@ -5,8 +5,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(typeof(StatPart_WorkTableOutdoors))]
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(StatPart_WorkTableOutdoors), "ExplanationPart")]
 public class WorkTableOutdoors_ExplanationPart_Patch
 {
 	public static string Postfix(string original, StatRequest req)

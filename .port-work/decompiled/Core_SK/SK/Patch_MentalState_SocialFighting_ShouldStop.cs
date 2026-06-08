@@ -5,8 +5,7 @@ using Verse.AI;
 
 namespace SK;
 
-[HarmonyPatch(typeof(MentalState_SocialFighting))]
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(MentalState_SocialFighting), "ShouldStop", MethodType.Getter)]
 public class Patch_MentalState_SocialFighting_ShouldStop
 {
 	private static bool Prefix(MentalState_SocialFighting __instance, ref bool __result)

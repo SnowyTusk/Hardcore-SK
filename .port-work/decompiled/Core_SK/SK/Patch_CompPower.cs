@@ -6,7 +6,7 @@ namespace SK;
 [HarmonyPatch]
 public class Patch_CompPower
 {
-	[HarmonyReversePatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyReversePatch(HarmonyReversePatchType.Original)]
 	[HarmonyPatch(typeof(CompPower), "CompInspectStringExtra")]
 	public static string CompPower(CompPower __instance)
 	{

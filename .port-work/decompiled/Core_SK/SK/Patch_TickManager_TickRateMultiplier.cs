@@ -4,8 +4,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(typeof(TickManager))]
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(TickManager), "TickRateMultiplier", MethodType.Getter)]
 public class Patch_TickManager_TickRateMultiplier
 {
 	private static bool Prefix(ref float __result)

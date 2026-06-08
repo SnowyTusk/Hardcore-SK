@@ -5,7 +5,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(MainMenuDrawer), "DoTranslationInfoRect")]
 internal class Patch_MainMenuDrawer_DoTranslationInfoRect
 {
 	private static bool Prefix(ref Rect outRect)

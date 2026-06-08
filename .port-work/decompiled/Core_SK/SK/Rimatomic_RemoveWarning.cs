@@ -30,7 +30,7 @@ public static class Rimatomic_RemoveWarning
 		return ModsConfig.IsActive("dubwise.rimatomics") && flag;
 	}
 
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(Rimatomics.DubUtils), "GetSkill")]
 	[HarmonyTranspiler]
 	public static IEnumerable<CodeInstruction> RemoveWarning(IEnumerable<CodeInstruction> instructions, ILGenerator generator)
 	{
@@ -49,6 +49,10 @@ public static class Rimatomic_RemoveWarning
 				flag = false;
 				list2.Add(i);
 			}
+		}
+		if (list2.Count < 4)
+		{
+			return list;
 		}
 		list.RemoveRange(list2[2], list2[3] - list2[2] + 1);
 		list.RemoveRange(list2[0], list2[1] - list2[0] + 1);

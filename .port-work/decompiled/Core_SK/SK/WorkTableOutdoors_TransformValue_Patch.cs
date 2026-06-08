@@ -5,8 +5,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(typeof(StatPart_WorkTableOutdoors))]
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(StatPart_WorkTableOutdoors), "TransformValue")]
 public class WorkTableOutdoors_TransformValue_Patch
 {
 	public static bool Prefix(StatRequest req, ref float val)

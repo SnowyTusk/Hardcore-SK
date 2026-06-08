@@ -6,7 +6,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(StatPart_WorkTableOutdoors), "Applies", new[] { typeof(ThingDef), typeof(Map), typeof(IntVec3) })]
 public class WorkTableOutdoors_Applies_Patch
 {
 	public static bool Prefix(bool __result, ThingDef def, Map map, IntVec3 c)

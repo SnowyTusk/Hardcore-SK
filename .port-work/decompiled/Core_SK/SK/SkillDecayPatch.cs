@@ -159,7 +159,7 @@ public static class SkillDecayPatch
 		return Controller.Settings.UseCustomSkillDecay;
 	}
 
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(SkillRecord), "LearningSaturatedToday", MethodType.Getter)]
 	[HarmonyPostfix]
 	public static void UnlockSoftLearnLock(SkillRecord __instance, ref bool __result)
 	{

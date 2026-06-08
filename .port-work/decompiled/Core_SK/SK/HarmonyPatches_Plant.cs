@@ -8,8 +8,7 @@ namespace SK;
 
 internal class HarmonyPatches_Plant
 {
-	[HarmonyPatch(typeof(Plant))]
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(Plant), "Graphic", MethodType.Getter)]
 	public class Patch_Plant_Graphic
 	{
 		private static bool Prefix(Plant __instance, ref Graphic __result)
@@ -135,8 +134,7 @@ internal class HarmonyPatches_Plant
 		}
 	}
 
-	[HarmonyPatch(typeof(Plant))]
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(Plant), "IngestibleNow", MethodType.Getter)]
 	public class Patch_Plant_IngestibleNow
 	{
 		private static void Postfix(Plant __instance, ref bool __result)
@@ -151,7 +149,7 @@ internal class HarmonyPatches_Plant
 		}
 	}
 
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(Plant), "GrowthRateFactor_Temperature", MethodType.Getter)]
 	public class Patch_Plant_GrowthRateFactor_Temperature
 	{
 		private static bool Prefix(Plant __instance, ref float __result)

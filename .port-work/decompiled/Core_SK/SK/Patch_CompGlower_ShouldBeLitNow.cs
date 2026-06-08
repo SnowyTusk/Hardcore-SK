@@ -3,8 +3,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(typeof(CompGlower))]
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(CompGlower), "ShouldBeLitNow", MethodType.Getter)]
 public class Patch_CompGlower_ShouldBeLitNow
 {
 	private static bool Prefix(CompGlower __instance, ref bool __result)

@@ -6,7 +6,7 @@ namespace SK;
 [HarmonyPatch]
 public static class MethadonePatch
 {
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(Hediff_Addiction), "CurStageIndex", MethodType.Getter)]
 	[HarmonyPostfix]
 	public static void InhibitWithdrawal(ref int __result, Hediff_Addiction __instance)
 	{

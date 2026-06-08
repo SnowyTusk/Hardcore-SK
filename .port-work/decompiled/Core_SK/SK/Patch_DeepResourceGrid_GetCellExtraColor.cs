@@ -4,7 +4,7 @@ using Verse;
 
 namespace SK;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(DeepResourceGrid), "GetCellExtraColor")]
 internal class Patch_DeepResourceGrid_GetCellExtraColor
 {
 	private unsafe static bool Prefix(DeepResourceGrid __instance, ref Color __result, int index)
