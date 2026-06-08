@@ -12,7 +12,7 @@ Branch: `rw-1.6-port`, based on `development`.
   - `hideAtSnowDepth` → `hideAtSnowOrSandDepth`
   - `wildness` (inside `<race>`) → `<Wildness>` inside `<statBases>`
 - Converted `<building><soundAmbient>` to `<CompProperties_AmbientSound>` in comps.
-- `<placingDraggableDimensions>` removed/commented out from affected Defs.
+- `<placingDraggableDimensions>` removed/commented out from affected Defs. NOTE: the more critical issue was in `BadHygiene.dll` which wrote to this field at runtime (see binary patch entry below).
 - `Core_SK.dll` and `SkyAI.dll` rebuilt against RimWorld 1.6 assemblies.
 - `Core_SK`: `CompBetterRottable_Patch` — renamed `"Tick"` to `"TickInterval"` (RimWorld 1.6 renamed `CompRottable.Tick(int)` to `TickInterval`); this was causing `PatchAll()` to throw, blocking all Core_SK Harmony patches.
 - `Core_SK`: `CompBetterRottable_Patch::Postfix` — replaced decompiler artifact `[HarmonyPatch(/*Could not decode attribute arguments.*/)]` with `[HarmonyPatch(typeof(CompRottable), "TicksUntilRotAtCurrentTemp", MethodType.Getter)]`; the original attribute constructor was `(Type, String, MethodType)` and the `ref int __result` Postfix signature confirmed `TicksUntilRotAtCurrentTemp` (the only int-returning property getter on `CompRottable`).
@@ -21,6 +21,9 @@ Branch: `rw-1.6-port`, based on `development`.
 - `Rimefeller_SK`: `BuildingsB_Refining.xml` — replaced removed `Rimefeller.CompRefineryPolymer` with `CompRefineryNeutro` (PolymerRefiner now produces Neutroamine; temporary fix pending investigation of 1.6 Rimefeller Polymer equivalent).
 - `Core_SK`: `Buildings_Furniture.xml` — removed `<blueprintClass>Blueprint_Bookcase</blueprintClass>` (class removed from RimWorld 1.6; default `Blueprint_Build` is used).
 - `Rimatomics_SK`: fixed unclosed `<building>` XML tag in `Buildings_G_HSK.xml` (broke entire file parse).
+- `Core_SK` 16 Harmony patch source files: fixed ILSpy-decompiled `[HarmonyPatch(/*Could not decode attribute arguments.*/)]` artifacts — replaced with explicit `[HarmonyPatch(typeof(T), "MethodName", MethodType.Getter)]` forms confirmed via reflection on 1.6 Assembly-CSharp.dll. Affects: HarmonyPatches_Plant (3 patches), MethadonePatch, Patch_CompDeepScanner_DoFind, Patch_CompGlower_ShouldBeLitNow, Patch_CompPower, Patch_DeepResourceGrid_GetCellExtraColor, Patch_Hediff_Injury_PainOffset, Patch_MainMenuDrawer_DoTranslationInfoRect, Patch_MentalState_SocialFighting_ShouldStop, Patch_TickManager_TickRateMultiplier, Rimatomic_RemoveWarning, SkillDecayPatch, WorkTableOutdoors_Applies_Patch, WorkTableOutdoors_ExplanationPart_Patch, WorkTableOutdoors_TransformValue_Patch.
+- `Rimatomics_SK Buildings_G_HSK.xml`: moved `<interactionCellOffset>` from inside `<building>` block to ThingDef root level (`BuildingProperties.interactionCellOffset` was removed in 1.6; the field now lives on `ThingDef` directly).
+- Map Preview: updated all 5 `.lfc` hash files in `1.5/Lunar/Components/` to match the 1.6-era DLLs already present there (MD5 mismatch caused "file is damaged or incomplete" from LunarLoader).
 - `Armor Racks` old 1.5 assembly bypassed for 1.6 via `LoadFolders.xml`.
 - `World Beautification Project` assembly bypassed for 1.6 (textures-only path).
 - `Prepare Landing` assembly bypassed for 1.6 (`LoadFolders.xml`).
@@ -68,7 +71,10 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 - `Animal Controls`: `TheLoneTec/RimWorld_AnimalControls` master `1.6/Assemblies/AnimalControls.dll` → placed in `1.6/Assemblies/` (new dir).
 - `What's that mod`: `Epicguru/WhatsThatMod` master `1.6/Assemblies/` (WhatsThatMod.dll + 0ColourPicker16.dll) → placed in `1.6/Assemblies/` (new dir).
 - `WikiRim` (HelpTab): `emipa606/WikiRim` main `1.6/Assemblies/HelpTab.dll` → placed in `1.6/Assemblies/` (new dir).
-- `ArchitectSense.dll` (Core_SK bundled): binary-patch attempt (Mono.Cecil) produced invalid IL (`call 0x0a000005` unresolved token); reverted to original 1.5 DLL. Now fails at runtime with a graceful `MissingMethodException` (QueueLongEvent 6-param vs 7-param) instead of `InvalidProgramException`.
+- `ArchitectSense.dll` (Core_SK bundled): moved to `AssembliesCompat/` — QueueLongEvent signature changed 6→7 params in 1.6; building category organization disabled on 1.6.
+- `Rainbeau's Archipelagos.dll` (Core_SK bundled): moved to `AssembliesCompat/` — patches `GenStep_Terrain.TerrainFrom` which was removed in 1.6; archipelago biome map generation disabled on 1.6 (defs still load).
+- `AnimalControls 1.6`: moved to `AssembliesCompat/` — `DefGenerator.GenerateImpliedDefs_PreResolve` NullRef crashes the game; XML-only mode (defs/patches load, no C# behavior).
+- `Dubs Bad Hygiene BadHygiene.dll`: binary-patched — removed `stfld BuildableDef.placingDraggableDimensions` in `Harmony_TerrainPostLoad::Prefix` (field removed in 1.6); was causing ~700 terrain def load failures (all floors, natural terrain, water, roads).
 
 ## Bypassed for 1.6 (DLL not loaded; feature unavailable)
 
@@ -77,6 +83,9 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 - `Rocketman`: no 1.6 GitHub release; `LoadFolders.xml` `<v1.6>` now points to new empty `1.6/` folder.
 - `While Your Up - PUAH+`: references removed `HaulAIUtility.HaulToStorageJob`; created empty `1.6/Assemblies/` dir.
 - `TakeItToStorage-jc-port`: transpiler incompatibility with 1.6 IL; created empty `1.6/Assemblies/` dir.
+- `ArchitectSense.dll` (Core_SK bundled): `AssembliesCompat/` — building panel organization lost on 1.6.
+- `Rainbeau's Archipelagos.dll` (Core_SK bundled): `AssembliesCompat/` — archipelago worldgen patches disabled on 1.6.
+- `AnimalControls 1.6 Assemblies`: `AssembliesCompat/` — C# behavior disabled; XML content still loads.
 
 ## Still removed from the active mod list
 
@@ -91,11 +100,11 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 ## Known remaining issues / next steps
 
 - `Skynet.dll` (`Mods/Skynet_SK/Assemblies/`, 147 KB) is unchanged from 1.5. Binary inspection shows it does not reference removed APIs (`PathFinderCostTuning`, `WorldGrid.tiles`, `ThingOwnerTick`), so it is likely compatible. Verify at runtime.
-- `Rainbeau's Archipelagos.dll` (Core_SK bundled): patches `GenStep_Terrain.TerrainFrom` which was removed in 1.6; non-fatal, biome workers still load.
 - `Ctrl F` / `TD Find Lib`: re-enable once a 1.6-compatible TD Find Lib release is available.
 - `RimThemesLite`: needs rebuild with 1.6 assemblies (Skyarkhangel custom fork, no public source); UI themes disabled.
 - `Rocketman`: needs a 1.6 Steam Workshop release; performance optimization disabled.
 - `While Your Up - PUAH+` / `TakeItToStorage`: need 1.6-compatible releases.
-- `ArchitectSense.Controller`: still fails with `MissingMethodException` on `QueueLongEvent` (6-param vs 7-param); needs a source-level fix or a 1.6 ArchitectSense rebuild.
+- `NewRatkin.StockGenerator_Mercenary`: TypeLoadException (vtable slot 6 invalid) — `StockGenerator` vtable changed in 1.6; Ratkin caravan traders broken. Needs NewRatkin.dll recompile.
+- `RWLayout` `SettingsUI.xml`: `ElementPrototype[]` missing parameterless constructor — cosmetic (mod settings UI); gameplay unaffected.
 - `Rimefeller PolymerRefiner`: needs investigation — `CompRefineryPolymer` was removed in 1.6 Rimefeller; the building currently produces Neutroamine as a stopgap. Find what replaced Polymers in upstream 1.6 Rimefeller XML.
 - Run the game and capture `Player.log` to verify remaining errors after the DLL and XML updates.
