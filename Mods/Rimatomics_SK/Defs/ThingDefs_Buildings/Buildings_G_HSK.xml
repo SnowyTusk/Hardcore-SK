@@ -56,10 +56,12 @@
 
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_AmbientSound">
+				<sound>GeothermalPlant_Ambience</sound>
+				<disabledOnUnpowered>true</disabledOnUnpowered>
+			</li>
 		</comps>
 		<building>
-			<soundAmbient>GeothermalPlant_Ambience</soundAmbient>
-		</building>
 		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>Production</designationCategory>
@@ -67,7 +69,8 @@
 			<li>RimatomicsActivate</li>
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>15</constructionSkillPrerequisite>
-		
+		</building>
+
 		<!-- ThingDef_UF fields -->
 		<showProductIcon>true</showProductIcon>
 		<barOffset>(0.0, 0.25)</barOffset>

@@ -40,6 +40,7 @@
 			<ComfyTemperatureMax>3000</ComfyTemperatureMax>
 			<MeleeDodgeChance>0.8</MeleeDodgeChance>
 			<MeleeCritChance>0</MeleeCritChance>
+			<Wildness>0.99</Wildness>
 		</statBases>
 		<tools>
 			<li Class="CombatExtended.ToolCE">
@@ -69,7 +70,6 @@
 			<useMeatFrom>Megaspider</useMeatFrom>
 			<fleshType>Void</fleshType>
 			<trainability>None</trainability>
-			<wildness>0.99</wildness>
 			<lifeStageAges>
 				<li>
 					<def>MechanoidFullyFormed</def>

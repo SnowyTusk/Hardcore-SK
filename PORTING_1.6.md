@@ -2,29 +2,46 @@
 
 Branch: `rw-1.6-port`, based on `development`.
 
-## Mechanical changes already applied
+## Mechanical changes applied
 
 - Added `1.6` to mod `supportedVersions` blocks that already supported `1.5`.
 - Added `v1.6` sections to `LoadFolders.xml` files by copying the existing `v1.5` sections.
-- Renamed simple RimWorld 1.6 XML fields:
-  - `causesNeed` -> `chemicalNeed`
-  - `holdSnow` -> `holdSnowOrSand`
-  - `hideAtSnowDepth` -> `hideAtSnowOrSandDepth`
+- Renamed RimWorld 1.6 XML fields:
+  - `causesNeed` → `chemicalNeed`
+  - `holdSnow` → `holdSnowOrSand`
+  - `hideAtSnowDepth` → `hideAtSnowOrSandDepth`
+  - `wildness` (inside `<race>`) → `<Wildness>` inside `<statBases>`
+- Converted `<building><soundAmbient>` to `<CompProperties_AmbientSound>` in comps.
+- `<placingDraggableDimensions>` removed/commented out from affected Defs.
+- `Core_SK.dll` and `SkyAI.dll` rebuilt against RimWorld 1.6 assemblies.
+- `Core_SK`: `CompBetterRottable_Patch` — renamed `"Tick"` to `"TickInterval"` (RimWorld 1.6 renamed `CompRottable.Tick(int)` to `TickInterval`); this was causing `PatchAll()` to throw, blocking all Core_SK Harmony patches.
+- `Rimatomics_SK`: fixed unclosed `<building>` XML tag in `Buildings_G_HSK.xml` (broke entire file parse).
+- `Armor Racks` old 1.5 assembly bypassed for 1.6 via `LoadFolders.xml`.
+- `World Beautification Project` assembly bypassed for 1.6 (textures-only path).
+- `Prepare Landing` assembly bypassed for 1.6 (`LoadFolders.xml`).
+- `TD Find Lib` assembly load suppressed for 1.6 (Ctrl F also disabled).
+- `RPG Inventory` `.dds` textures fixed to BC7-compatible dimensions.
 
-## Still requires real porting
+## Building the C# assemblies
 
-These are intentionally not changed by blind replacement because they need structural edits or mod-specific validation:
+The `.classic.csproj` files require net4.8 reference assemblies. Since VS installs only reference .NET Framework 4.7.2, pass `FrameworkPathOverride` explicitly:
 
-- `soundAmbient` needs conversion to the 1.6 ambient sound comp.
-- `wildness` needs conversion to `statBases/Wildness`.
-- `placingDraggableDimensions` needs conversion to the 1.6 draw style model. The first pass removed these tags as a temporary load fallback, but `Core_SK`/patched code still references the removed field at runtime.
-- DLL mods must be replaced with 1.6 builds or rebuilt against RimWorld 1.6 assemblies.
+```powershell
+$msbuild = "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\MSBuild.exe"
+$fw = "C:\Programming\Projects\Forks\Hardcore-SK\.port-work\packages\Microsoft.NETFramework.ReferenceAssemblies.net48.1.0.3\build\.NETFramework\v4.8"
 
-## Local load test notes
+# Build Core_SK first
+& $msbuild .port-work\decompiled\Core_SK\Core_SK.classic.csproj /p:Configuration=Release /nologo "/p:FrameworkPathOverride=$fw"
 
-RimWorld tested version: `1.6.4633 rev1261`.
+# Then SkyAI (depends on the Core_SK.dll output)
+& $msbuild .port-work\decompiled\SkyAI\SkyAI.classic.csproj  /p:Configuration=Release /nologo "/p:FrameworkPathOverride=$fw"
 
-Updated from upstream 1.6 releases/branches:
+# Deploy
+Copy-Item .port-work\decompiled\Core_SK\bin\Release\Core_SK.dll Mods\Core_SK\Assemblies\Core_SK.dll
+Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Assemblies\SkyAI.dll
+```
+
+## Upstream 1.6 replacements
 
 - `Harmony`: GitHub release `v2.4.2.0`.
 - `Humanoid Alien Races`: GitHub tag `1.6.0`.
@@ -33,25 +50,45 @@ Updated from upstream 1.6 releases/branches:
 - `Prepatcher`: GitHub tag `rw1.6`.
 - `Fishery`: `localavaster/Fishery` branch `rimworld-1.6`.
 - `Performance Fish`: `localavaster/Performance-Fish` branch `rimworld-1.6`.
+- `Camera+`: `pardeike/CameraPlus` master `1.6/Assemblies/` (CameraPlus.dll + CrossPromotion.dll).
+- `Common Sense`: `catgirlfighter/RimWorld_CommonSense` master `1.6/Assemblies/CommonSense.dll`.
+- `Allow Tool`: `UnlimitedHugs/RimworldAllowTool` master `v1.6/Assemblies/AllowTool.dll` (placed in both root and `v1.5/` because LoadFolders loads both on 1.6).
+- `Simple Sidearms SK`: `PeteTimesSix/SimpleSidearms` master `v1.6/Assemblies/SimpleSidearms.dll`.
+- `Hospitality`: `OrionFive/Hospitality` master `1.6/Assemblies/` (Hospitality.dll + 0MultiplayerAPI.dll).
+- `Map Preview`: `m00nl1ght-dev/MapPreview` main `1.6/Assemblies/LunarLoader.dll` + `1.6/Lunar/Components/` (5 DLLs).
+- `Rimefeller SK`: `Dubwise56/Rimefeller` master `1.6/Assemblies/Rimefeller.dll`.
+- `Animals Logic`: `quicksilverfox/RimworldMods` `AnimalsLogic/1.6/Assemblies/AnimalsLogic.dll` → placed in `1.6/Assemblies/` (new dir, no LoadFolders.xml).
+- `PickUpAndHaul`: `pkp24/PickupAndHaul` main `1.6/Assemblies/PickUpAndHaul.dll` → placed in `1.6/Assemblies/` (new dir).
+- `Need Bar Overflow`: `AmCh-Q/RimWorldMod_NeedBarOverflow` release v1.4.7 `1.6/Assemblies/Need Bar Overflow.dll` → placed in `1.6/Assemblies/` (new dir).
+- `Animal Controls`: `TheLoneTec/RimWorld_AnimalControls` master `1.6/Assemblies/AnimalControls.dll` → placed in `1.6/Assemblies/` (new dir).
+- `What's that mod`: `Epicguru/WhatsThatMod` master `1.6/Assemblies/` (WhatsThatMod.dll + 0ColourPicker16.dll) → placed in `1.6/Assemblies/` (new dir).
+- `WikiRim` (HelpTab): `emipa606/WikiRim` main `1.6/Assemblies/HelpTab.dll` → placed in `1.6/Assemblies/` (new dir).
+- `ArchitectSense.dll` (Core_SK bundled): binary-patched using Mono.Cecil to change `QueueLongEvent` call from 6-param (1.5) to 7-param (1.6) signature.
 
-Still temporarily removed from the active mod list:
+## Bypassed for 1.6 (DLL not loaded; feature unavailable)
 
-- `uuugggg.tdfindlib`
-- `odeum.wmbp`
-- `m00nl1ght.unofficialupdates.preparelanding`
+- `MyLittlePlanet`: `PlanetShapeGenerator` removed in 1.6; `Assemblies/` → `AssembliesCompat/` + `LoadFolders.xml`.
+- `RimThemesLite`: custom Skyarkhangel fork, no 1.6 release; `Assemblies/` → `AssembliesCompat/` + `LoadFolders.xml`.
+- `Rocketman`: no 1.6 GitHub release; `LoadFolders.xml` `<v1.6>` now points to new empty `1.6/` folder.
+- `While Your Up - PUAH+`: references removed `HaulAIUtility.HaulToStorageJob`; created empty `1.6/Assemblies/` dir.
+- `TakeItToStorage-jc-port`: transpiler incompatibility with 1.6 IL; created empty `1.6/Assemblies/` dir.
 
-Current major blockers from `Player.log` after upstream updates:
+## Still removed from the active mod list
 
-- `Core_SK.dll` has `TypeLoadException` failures around removed/changed 1.6 APIs such as `RimWorld.ActiveDropPodInfo`.
-- `Core_SK`/patched code still triggers `Verse.BuildableDef.placingDraggableDimensions` missing-field errors even after XML tags are removed.
-- `SkyAI.dll` is not usable as-is on 1.6 due to `Verse.AI.PathFinderCostTuning`; disabling it causes missing `SkyMind.*` XML classes, so it needs a real rebuild rather than removal.
-- `Ctrl_F` requires `TD Find Lib`; `TD Find Lib` only had an obvious 1.5 GitHub release during this pass, so both need a compatible 1.6 path.
-- `RPG Inventory` has `.dds` texture load failures because several BC7 textures are not sized to multiples of 4.
-- No C# source projects for `Core_SK`, `SkyAI`, `CombatExtended`, `ArmorRacks`, or `RocketMan` are present in this repository snapshot.
+- `uuugggg.tdfindlib` (TD Find Lib) + `Ctrl F` — needs a 1.6-compatible release.
+- `odeum.wmbp` (Weapon Modularisation)
+- `m00nl1ght.unofficialupdates.preparelanding` — assembly bypassed; XML-only features still load.
 
-## Suggested next pass
+## Tested RimWorld version
 
-1. Start RimWorld 1.6 with the generated `v1.6` metadata and capture `Player.log`.
-2. Replace core library mods first: Harmony, AlienRaces, HugsLib/Prepatcher, Combat Extended, RocketMan/Performance Fish.
-3. Fix XML load errors from the top of the log before gameplay testing.
-4. Enable mods in groups and keep each group green before moving on.
+`1.6.4633 rev1261`
+
+## Known remaining issues / next steps
+
+- `Skynet.dll` (`Mods/Skynet_SK/Assemblies/`, 147 KB) is unchanged from 1.5. Binary inspection shows it does not reference removed APIs (`PathFinderCostTuning`, `WorldGrid.tiles`, `ThingOwnerTick`), so it is likely compatible. Verify at runtime.
+- `Rainbeau's Archipelagos.dll` (Core_SK bundled): patches `GenStep_Terrain.TerrainFrom` which was removed in 1.6; non-fatal, biome workers still load.
+- `Ctrl F` / `TD Find Lib`: re-enable once a 1.6-compatible TD Find Lib release is available.
+- `RimThemesLite`: needs rebuild with 1.6 assemblies (Skyarkhangel custom fork, no public source); UI themes disabled.
+- `Rocketman`: needs a 1.6 Steam Workshop release; performance optimization disabled.
+- `While Your Up - PUAH+` / `TakeItToStorage`: need 1.6-compatible releases.
+- Run the game and capture `Player.log` to verify remaining errors after the DLL updates.

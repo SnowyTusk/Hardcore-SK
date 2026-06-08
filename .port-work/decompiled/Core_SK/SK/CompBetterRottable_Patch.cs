@@ -16,7 +16,7 @@ public static class CompBetterRottable_Patch
 {
 	private static readonly MethodBase RotProgressSetter = AccessTools.PropertySetter(typeof(CompRottable), "RotProgress");
 
-	[HarmonyPatch(typeof(CompRottable), "Tick", new Type[] { typeof(int) })]
+	[HarmonyPatch(typeof(CompRottable), "TickInterval", new Type[] { typeof(int) })]
 	[HarmonyTranspiler]
 	public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
 	{

@@ -26,6 +26,7 @@
 			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
 			<DecompressionResistance MayRequire="kentington.saveourship2">1</DecompressionResistance>
 			<VacuumSpeedMultiplier MayRequire="kentington.saveourship2">2</VacuumSpeedMultiplier>
+			<Wildness>0.1</Wildness>
 		</statBases>
 		<receivesSignals>false</receivesSignals>
 		<inspectorTabs>
@@ -48,7 +49,6 @@
 			<intelligence>ToolUser</intelligence>
 			<makesFootprints>false</makesFootprints>
 			<nameCategory>HumanStandard</nameCategory>
-			<wildness>0.1</wildness>
 			<mateMtbHours>0</mateMtbHours>
 			<ageGenerationCurve>
 				<points>

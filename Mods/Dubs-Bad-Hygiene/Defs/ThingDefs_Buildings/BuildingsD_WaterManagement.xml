@@ -621,9 +621,11 @@
 				<capacity>10000</capacity>
 				<priority>2</priority>
 			</li>
+			<li Class="CompProperties_AmbientSound">
+				<sound>sewage_Ambience</sound>
+			</li>
 		</comps>
 		<building>
-			<soundAmbient>sewage_Ambience</soundAmbient>
 			<ai_chillDestination>false</ai_chillDestination>
 			<paintable>true</paintable>
 		</building>
