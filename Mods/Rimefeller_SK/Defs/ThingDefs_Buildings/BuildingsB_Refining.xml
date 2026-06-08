@@ -264,9 +264,9 @@
 				<compClass>CompHeatPusherPowered</compClass>
 				<heatPerSecond>6</heatPerSecond>
 			</li>
-			<li Class="Rimefeller.CompProperties_Refinery">       
-				<compClass>Rimefeller.CompRefineryPolymer</compClass>
-				<Product>Polymers</Product>
+			<li Class="Rimefeller.CompProperties_Refinery">
+				<compClass>Rimefeller.CompRefineryNeutro</compClass>
+				<Product>Neutroamine</Product>
 				<StackSize>20</StackSize>
 				<BufferSize>50</BufferSize>
 				<ConsumeRate>1.7</ConsumeRate>

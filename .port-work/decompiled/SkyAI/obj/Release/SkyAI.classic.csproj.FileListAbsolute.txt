@@ -49,3 +49,5 @@ C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\bin\Releas
 C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\obj\Release\SkyAI.cl.B4B26C54.Up2Date
 C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\obj\Release\SkyAI.dll
 C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\obj\Release\SkyAI.pdb
+C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\obj\Release\SkyAI.Properties.Resources.resources
+C:\Programming\Projects\Forks\Hardcore-SK\.port-work\decompiled\SkyAI\obj\Release\SkyAI.classic.csproj.GenerateResource.cache

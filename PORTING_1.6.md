@@ -15,6 +15,11 @@ Branch: `rw-1.6-port`, based on `development`.
 - `<placingDraggableDimensions>` removed/commented out from affected Defs.
 - `Core_SK.dll` and `SkyAI.dll` rebuilt against RimWorld 1.6 assemblies.
 - `Core_SK`: `CompBetterRottable_Patch` — renamed `"Tick"` to `"TickInterval"` (RimWorld 1.6 renamed `CompRottable.Tick(int)` to `TickInterval`); this was causing `PatchAll()` to throw, blocking all Core_SK Harmony patches.
+- `Core_SK`: `CompBetterRottable_Patch::Postfix` — replaced decompiler artifact `[HarmonyPatch(/*Could not decode attribute arguments.*/)]` with `[HarmonyPatch(typeof(CompRottable), "TicksUntilRotAtCurrentTemp", MethodType.Getter)]`; the original attribute constructor was `(Type, String, MethodType)` and the `ref int __result` Postfix signature confirmed `TicksUntilRotAtCurrentTemp` (the only int-returning property getter on `CompRottable`).
+- `SkyAI`: added `<EmbeddedResource>` entry for `SkyAI.Properties.Resources.resx` to `SkyAI.classic.csproj` with explicit `<LogicalName>SkyAI.Properties.Resources.resources</LogicalName>`; without it the rebuild produced a DLL with no embedded resources, causing `MissingManifestResourceException` at runtime.
+- `Map Preview`: updated `1.5/Assemblies/LunarLoader.dll` to the 1.6 version; old 1.5 loader was incompatible with the 1.6 component DLLs already in `1.5/Lunar/Components/`, causing "file is damaged or incomplete".
+- `Rimefeller_SK`: `BuildingsB_Refining.xml` — replaced removed `Rimefeller.CompRefineryPolymer` with `CompRefineryNeutro` (PolymerRefiner now produces Neutroamine; temporary fix pending investigation of 1.6 Rimefeller Polymer equivalent).
+- `Core_SK`: `Buildings_Furniture.xml` — removed `<blueprintClass>Blueprint_Bookcase</blueprintClass>` (class removed from RimWorld 1.6; default `Blueprint_Build` is used).
 - `Rimatomics_SK`: fixed unclosed `<building>` XML tag in `Buildings_G_HSK.xml` (broke entire file parse).
 - `Armor Racks` old 1.5 assembly bypassed for 1.6 via `LoadFolders.xml`.
 - `World Beautification Project` assembly bypassed for 1.6 (textures-only path).
@@ -63,7 +68,7 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 - `Animal Controls`: `TheLoneTec/RimWorld_AnimalControls` master `1.6/Assemblies/AnimalControls.dll` → placed in `1.6/Assemblies/` (new dir).
 - `What's that mod`: `Epicguru/WhatsThatMod` master `1.6/Assemblies/` (WhatsThatMod.dll + 0ColourPicker16.dll) → placed in `1.6/Assemblies/` (new dir).
 - `WikiRim` (HelpTab): `emipa606/WikiRim` main `1.6/Assemblies/HelpTab.dll` → placed in `1.6/Assemblies/` (new dir).
-- `ArchitectSense.dll` (Core_SK bundled): binary-patched using Mono.Cecil to change `QueueLongEvent` call from 6-param (1.5) to 7-param (1.6) signature.
+- `ArchitectSense.dll` (Core_SK bundled): binary-patch attempt (Mono.Cecil) produced invalid IL (`call 0x0a000005` unresolved token); reverted to original 1.5 DLL. Now fails at runtime with a graceful `MissingMethodException` (QueueLongEvent 6-param vs 7-param) instead of `InvalidProgramException`.
 
 ## Bypassed for 1.6 (DLL not loaded; feature unavailable)
 
@@ -81,7 +86,7 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 
 ## Tested RimWorld version
 
-`1.6.4633 rev1261`
+`1.6.4850 rev646`
 
 ## Known remaining issues / next steps
 
@@ -91,4 +96,6 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 - `RimThemesLite`: needs rebuild with 1.6 assemblies (Skyarkhangel custom fork, no public source); UI themes disabled.
 - `Rocketman`: needs a 1.6 Steam Workshop release; performance optimization disabled.
 - `While Your Up - PUAH+` / `TakeItToStorage`: need 1.6-compatible releases.
-- Run the game and capture `Player.log` to verify remaining errors after the DLL updates.
+- `ArchitectSense.Controller`: still fails with `MissingMethodException` on `QueueLongEvent` (6-param vs 7-param); needs a source-level fix or a 1.6 ArchitectSense rebuild.
+- `Rimefeller PolymerRefiner`: needs investigation — `CompRefineryPolymer` was removed in 1.6 Rimefeller; the building currently produces Neutroamine as a stopgap. Find what replaced Polymers in upstream 1.6 Rimefeller XML.
+- Run the game and capture `Player.log` to verify remaining errors after the DLL and XML updates.

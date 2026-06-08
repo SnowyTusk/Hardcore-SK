@@ -37,7 +37,7 @@ public static class CompBetterRottable_Patch
 		return list;
 	}
 
-	[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+	[HarmonyPatch(typeof(CompRottable), "TicksUntilRotAtCurrentTemp", MethodType.Getter)]
 	[HarmonyPostfix]
 	public static void Postfix(CompRottable __instance, ref int __result)
 	{
