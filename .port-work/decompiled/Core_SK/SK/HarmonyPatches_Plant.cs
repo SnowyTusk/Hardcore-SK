@@ -1,3 +1,4 @@
+using System;
 using System.Linq;
 using HarmonyLib;
 using RimWorld;
@@ -169,10 +170,10 @@ internal class HarmonyPatches_Plant
 		}
 	}
 
-	[HarmonyPatch(typeof(PlantUtility), "GrowthSeasonNow")]
+	[HarmonyPatch(typeof(PlantUtility), "GrowthSeasonNow", new Type[] { typeof(IntVec3), typeof(Map), typeof(ThingDef) })]
 	public class Patch_PlantUtility_GrowthSeasonNow
 	{
-		private static bool Prefix(ref bool __result, IntVec3 c, Map map, bool forSowing)
+		private static bool Prefix(ref bool __result, IntVec3 c, Map map, ThingDef plantDef)
 		{
 			Room roomOrAdjacent = c.GetRoomOrAdjacent(map, RegionType.Set_All);
 			if (roomOrAdjacent == null)
@@ -186,13 +187,9 @@ internal class HarmonyPatches_Plant
 			{
 				specialPlant = plant.def.GetModExtension<SpecialPlant>();
 			}
-			if (specialPlant == null && forSowing && c.GetZone(map) is Zone_Growing zone_Growing)
+			if (specialPlant == null && plantDef != null)
 			{
-				ThingDef plantDefToGrow = zone_Growing.GetPlantDefToGrow();
-				if (plantDefToGrow != null)
-				{
-					specialPlant = plantDefToGrow.GetModExtension<SpecialPlant>();
-				}
+				specialPlant = plantDef.GetModExtension<SpecialPlant>();
 			}
 			if (specialPlant == null)
 			{

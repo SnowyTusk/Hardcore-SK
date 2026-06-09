@@ -59,7 +59,7 @@ internal class GameCondition_Drought : GameCondition
 	{
 		typeof(IntVec3),
 		typeof(Map),
-		typeof(bool)
+		typeof(ThingDef)
 	})]
 	[HarmonyPostfix]
 	public static void GrowthSeasonNow_Postfix(ref bool __result, IntVec3 c, Map map)
