@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Text;
-using ExpandedRoofing;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -32,38 +31,24 @@ public static class SK_Utility
 	public static bool ShouldBreachRoof(IntVec3 loc, Map map)
 	{
 		RoofDef roofDef = map.roofGrid.RoofAt(loc);
-		if (roofDef != null)
+		if (roofDef != null && roofDef.defName != null && roofDef.defName.Contains("Bunker"))
 		{
-			RoofExtension modExtension = ((Def)roofDef).GetModExtension<RoofExtension>();
-			if (modExtension != null && modExtension.spawnerDef.defName.Equals("BunkerRoofFraming"))
-			{
-				return false;
-			}
+			return false;
 		}
 		return true;
 	}
 
 	public static void DamageRoof(IntVec3 loc, Map map, int damage)
 	{
-		if (Controller.Settings.EnableRoofDamage)
-		{
-			RoofMaintenance_MapComponenent component = map.GetComponent<RoofMaintenance_MapComponenent>();
-			if (component != null)
-			{
-				component.DamageRoof(loc, damage);
-			}
-		}
+		// RoofMaintenance_MapComponenent.DamageRoof removed in ExpandedRoofing 1.6
 	}
 
 	public static bool HasThickRoofOnPosition(IntVec3 loc, Map map)
 	{
 		if (map != null)
 		{
-			RoofMaintenance_MapComponenent component = map.GetComponent<RoofMaintenance_MapComponenent>();
-			if (component != null && component.roofMaintenanceGrid != null && component.HasThingRoof(loc))
-			{
-				return true;
-			}
+			RoofDef roofDef = map.roofGrid.RoofAt(loc);
+			return roofDef != null && roofDef.isThickRoof;
 		}
 		return false;
 	}
