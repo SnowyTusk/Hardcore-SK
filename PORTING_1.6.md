@@ -23,12 +23,21 @@ Branch: `rw-1.6-port`, based on `development`.
 - `Rimatomics_SK`: fixed unclosed `<building>` XML tag in `Buildings_G_HSK.xml` (broke entire file parse).
 - `Core_SK` 16 Harmony patch source files: fixed ILSpy-decompiled `[HarmonyPatch(/*Could not decode attribute arguments.*/)]` artifacts — replaced with explicit `[HarmonyPatch(typeof(T), "MethodName", MethodType.Getter)]` forms confirmed via reflection on 1.6 Assembly-CSharp.dll. Affects: HarmonyPatches_Plant (3 patches), MethadonePatch, Patch_CompDeepScanner_DoFind, Patch_CompGlower_ShouldBeLitNow, Patch_CompPower, Patch_DeepResourceGrid_GetCellExtraColor, Patch_Hediff_Injury_PainOffset, Patch_MainMenuDrawer_DoTranslationInfoRect, Patch_MentalState_SocialFighting_ShouldStop, Patch_TickManager_TickRateMultiplier, Rimatomic_RemoveWarning, SkillDecayPatch, WorkTableOutdoors_Applies_Patch, WorkTableOutdoors_ExplanationPart_Patch, WorkTableOutdoors_TransformValue_Patch.
 - `Rimatomics_SK Buildings_G_HSK.xml`: moved `<interactionCellOffset>` from inside `<building>` block to ThingDef root level (`BuildingProperties.interactionCellOffset` was removed in 1.6; the field now lives on `ThingDef` directly).
+- `Rimatomics_SK Buildings_G_HSK.xml`: moved `<terrainAffordanceNeeded>`, `<designationCategory>`, `<researchPrerequisites>`, `<constructionSkillPrerequisite>` from inside `<building>` to ThingDef root level (all four moved from `BuildingProperties` to `ThingDef` in 1.6).
 - Map Preview: updated all 5 `.lfc` hash files in `1.5/Lunar/Components/` to match the 1.6-era DLLs already present there (MD5 mismatch caused "file is damaged or incomplete" from LunarLoader).
 - `Armor Racks` old 1.5 assembly bypassed for 1.6 via `LoadFolders.xml`.
 - `World Beautification Project` assembly bypassed for 1.6 (textures-only path).
 - `Prepare Landing` assembly bypassed for 1.6 (`LoadFolders.xml`).
 - `TD Find Lib` assembly load suppressed for 1.6 (Ctrl F also disabled).
 - `RPG Inventory` `.dds` textures fixed to BC7-compatible dimensions.
+- `Core_SK` `HarmonyPatches_Plant.cs`: fixed `PlantUtility.GrowthSeasonNow` ambiguous match — RimWorld 1.6 changed the overload from `(IntVec3, Map, bool forSowing)` to `(IntVec3, Map, ThingDef)`; added parameter type list to `[HarmonyPatch]` attribute and updated Prefix signature + zone-lookup logic accordingly. Same fix applied to `GameCondition_Drought.cs`.
+- `Dubs Mint Menus`: 1.5 DLL bypassed for 1.6 (`LoadFolders.xml` + empty `1.6/Assemblies/`) — `GizmoGridDrawer` target method removed in 1.6.
+- `MoonLight SK`: 1.5 DLL bypassed for 1.6 — `QueueLongEvent` 6→7 param change.
+- `Non uno Pinata`: 1.5 DLL bypassed for 1.6 — `Widgets.ThingIcon` signature change.
+- `Core_SK/AssembliesCompat/UniversalFermenter_SK.dll`: moved from `Assemblies/` — `Listing_Standard.Label(string,float,string)` removed in 1.6 (now `Label(string,float,Nullable<TipSignal>)`); cctor was throwing TypeInitializationException blocking all Harmony patches.
+- `RatkinRaceHSK TraderKinds_Caravan_Ratkin.xml`: replaced `<li Class="NewRatkin.StockGenerator_Mercenary">` with `StockGenerator_BuyExpensiveSimple` — vtable slot 6 invalid in 1.6 StockGenerator base class was causing TypeLoadException that failed the entire XML file load.
+- `Core_SK_ExpandedRoofing`: updated `ExpandedRoofing.dll` to 1.6-compatible version from emipa606's fork (fixes transpiler invalid IL on `JobGiver_Work.TryIssueJobPackage` and LINQ sequence failures in HarmonyPatches cctor).
+- `Core_SK_DeepStorage`: updated `LWM.DeepStorage.dll` to 1.6-compatible version from SP4RTAN's fork (fixes transpiler invalid IL on `GenThing.ItemCenterAt`).
 
 ## Building the C# assemblies
 
@@ -104,7 +113,11 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 - `RimThemesLite`: needs rebuild with 1.6 assemblies (Skyarkhangel custom fork, no public source); UI themes disabled.
 - `Rocketman`: needs a 1.6 Steam Workshop release; performance optimization disabled.
 - `While Your Up - PUAH+` / `TakeItToStorage`: need 1.6-compatible releases.
-- `NewRatkin.StockGenerator_Mercenary`: TypeLoadException (vtable slot 6 invalid) — `StockGenerator` vtable changed in 1.6; Ratkin caravan traders broken. Needs NewRatkin.dll recompile.
+- `NewRatkin.StockGenerator_Mercenary`: vtable slot 6 invalid — XML workaround applied (StockGenerator_BuyExpensiveSimple substituted), but NewRatkin.dll itself still has broken vtable. Ratkin "free company" caravan won't generate mercenary pawns. Full fix needs NewRatkin.dll recompile.
 - `RWLayout` `SettingsUI.xml`: `ElementPrototype[]` missing parameterless constructor — cosmetic (mod settings UI); gameplay unaffected.
 - `Rimefeller PolymerRefiner`: needs investigation — `CompRefineryPolymer` was removed in 1.6 Rimefeller; the building currently produces Neutroamine as a stopgap. Find what replaced Polymers in upstream 1.6 Rimefeller XML.
-- Run the game and capture `Player.log` to verify remaining errors after the DLL and XML updates.
+- `DaysWorthOfFoodCalculator`: null method for `ChJees.Androids` and `com.skyarkhangel.skynet` — Android mod and Skynet patches for DaysWorthOfFoodCalculator fail because target methods changed in 1.6. Investigate.
+- `UniversalFermenter_SK.dll`: moved to AssembliesCompat — fermentation Harmony patches don't apply on 1.6; investigate 1.6-compatible `Listing_Standard.Label` call.
+- `Dubs Mint Menus` / `MoonLight SK` / `Non uno Pinata`: DLLs bypassed for 1.6; check for 1.6-compatible upstream releases.
+- `Core_SK_ExpandedRoofing` / `Core_SK_DeepStorage`: need user to download 1.6-compatible DLLs (see mechanical changes section for sources); pending verification at runtime.
+- Run the game and capture `Player.log` to verify remaining errors after all DLL and XML updates.
