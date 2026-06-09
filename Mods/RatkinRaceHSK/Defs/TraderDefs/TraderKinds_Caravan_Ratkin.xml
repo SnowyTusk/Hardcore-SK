@@ -488,12 +488,7 @@
 					<max>0</max>
 				</thingDefCountRange>
 			</li>
-			<li Class="NewRatkin.StockGenerator_Mercenary">
-				<countRange>
-					<min>3</min>
-					<max>6</max>
-				</countRange>
-			</li>			
+			<li Class="StockGenerator_BuyExpensiveSimple" />			
 			<li Class="StockGenerator_SingleDef">
 				<thingDef>ComponentIndustrial</thingDef>
 				<countRange>
