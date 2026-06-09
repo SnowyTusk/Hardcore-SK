@@ -62,14 +62,12 @@
 			</li>
 		</comps>
 		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
-		<building>
 		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
 		<designationCategory>Production</designationCategory>
 		<researchPrerequisites>
 			<li>RimatomicsActivate</li>
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>15</constructionSkillPrerequisite>
-		</building>
 
 		<!-- ThingDef_UF fields -->
 		<showProductIcon>true</showProductIcon>
