@@ -120,4 +120,5 @@ Copy-Item .port-work\decompiled\SkyAI\bin\Release\SkyAI.dll     Mods\Core_SK\Ass
 - `UniversalFermenter_SK.dll`: moved to AssembliesCompat — fermentation Harmony patches don't apply on 1.6; investigate 1.6-compatible `Listing_Standard.Label` call.
 - `Dubs Mint Menus` / `MoonLight SK` / `Non uno Pinata`: DLLs bypassed for 1.6; check for 1.6-compatible upstream releases.
 - `Core_SK_ExpandedRoofing` / `Core_SK_DeepStorage`: need user to download 1.6-compatible DLLs (see mechanical changes section for sources); pending verification at runtime.
+- `Core_SK`: `Patch_StorytellerUtility_DefaultThreatPointsNow` — `PointsFactorForColonyMutantsCurve` renamed to `PointsFactorForColonySubhumanCurve` in 1.6; `AccessTools.Field` returned null causing `ArgumentNullException` in Harmony `Is()`. Fixed field lookup to use new name.
 - Run the game and capture `Player.log` to verify remaining errors after all DLL and XML updates.

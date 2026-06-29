@@ -20,7 +20,7 @@ public static class Patch_StorytellerUtility_DefaultThreatPointsNow
 
 	private static readonly FieldInfo mechfactorWealthCurve = AccessTools.Field(typeof(StorytellerUtility), "PointsFactorForColonyMechsCurve");
 
-	private static readonly FieldInfo mutantfactorWealthCurve = AccessTools.Field(typeof(StorytellerUtility), "PointsFactorForColonyMutantsCurve");
+	private static readonly FieldInfo mutantfactorWealthCurve = AccessTools.Field(typeof(StorytellerUtility), "PointsFactorForColonySubhumanCurve");
 
 	private static readonly FieldInfo fixedWealthCurve = AccessTools.Field(typeof(StorytellerUtility), "FixedWealthModeMapWealthFromTimeCurve");
 

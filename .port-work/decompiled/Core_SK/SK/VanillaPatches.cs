@@ -6,6 +6,7 @@ using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
+using RimWorld.Planet;
 using SK.Utils;
 using UnityEngine;
 using Verse;
@@ -113,7 +114,9 @@ public static class VanillaPatches
 		List<CodeInstruction> list = new List<CodeInstruction>(instructions);
 		Label label = generator.DefineLabel();
 		int num = list.FindIndex((CodeInstruction x) => CodeInstructionExtensions.Is(x, OpCodes.Callvirt, (MemberInfo)AccessTools.Method(typeof(Dictionary<string, FileInfo>), "ContainsKey", (Type[])null, (Type[])null)));
+		if (num < 0) return list;
 		int num2 = list.FindIndex(num, (CodeInstruction x) => CodeInstructionExtensions.Is(x, OpCodes.Callvirt, (MemberInfo)AccessTools.Method(typeof(Dictionary<string, FileInfo>), "Add", (Type[])null, (Type[])null)));
+		if (num2 < 0) return list;
 		list[num2 + 1].labels.Add((Label)list[num + 1].operand);
 		list.InsertRange(num2 + 1, (IEnumerable<CodeInstruction>)(object)new CodeInstruction[4]
 		{
@@ -155,7 +158,7 @@ public static class VanillaPatches
 	[HarmonyPriority(0)]
 	[HarmonyPatch(typeof(SitePartWorker_WorkSite_Hunting), "LootThings")]
 	[HarmonyPrefix]
-	public static bool Prefix(int tile, ref IEnumerable<SitePartWorker_WorkSite.CampLootThingStruct> __result)
+	public static bool Prefix(PlanetTile tile, ref IEnumerable<SitePartWorker_WorkSite.CampLootThingStruct> __result)
 	{
 		IEnumerable<ThingDef> source = from x in Find.WorldGrid[tile].PrimaryBiome.AllWildAnimals
 			where x.RaceProps.leatherDef != null
